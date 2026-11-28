@@ -1,0 +1,4361 @@
+{
+ "meta": {
+  "id": "christmas-2026",
+  "name": "Christmas Road Trip 2026",
+  "start": "2026-12-19",
+  "end": "2027-01-03",
+  "origin": "dallas",
+  "vehicle": "Tesla",
+  "dogs": {
+   "count": 3,
+   "minWeightLb": 35
+  },
+  "schema": 1,
+  "seededAt": "2026-11-28"
+ },
+ "settings": {
+  "gapThresholdMi": 120,
+  "aiAutonomy": "approve-consequential",
+  "routeCorridorMi": 12,
+  "chargeAllowanceMinPer100Mi": 12,
+  "dogBreakMinPer2h": 15
+ },
+ "climate": {
+  "note": "Approximate December/January daily normals (°F) for planning only — not forecasts. Source: NOAA NCEI 1991–2020 normals for nearby stations; values rounded and not individually verified.",
+  "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+  "byPlace": {
+   "dallas": [
+    57,
+    38
+   ],
+   "roswell": [
+    56,
+    26
+   ],
+   "capitan": [
+    50,
+    22
+   ],
+   "white_sands": [
+    58,
+    28
+   ],
+   "alamogordo": [
+    58,
+    30
+   ],
+   "willcox": [
+    59,
+    27
+   ],
+   "chiricahua": [
+    56,
+    28
+   ],
+   "gila_bend": [
+    67,
+    42
+   ],
+   "yuma": [
+    69,
+    46
+   ],
+   "imperial_dunes": [
+    68,
+    42
+   ],
+   "h_oceanvilla": [
+    65,
+    48
+   ],
+   "h_rowan": [
+    69,
+    45
+   ],
+   "joshua_tree": [
+    60,
+    36
+   ],
+   "lone_pine": [
+    55,
+    26
+   ],
+   "death_valley": [
+    65,
+    40
+   ],
+   "beatty": [
+    54,
+    26
+   ],
+   "mojave": [
+    58,
+    33
+   ],
+   "henderson": [
+    58,
+    40
+   ],
+   "red_rock": [
+    56,
+    36
+   ],
+   "flagstaff": [
+    43,
+    17
+   ],
+   "amarillo": [
+    49,
+    24
+   ]
+  }
+ },
+ "places": {
+  "dallas": {
+   "id": "dallas",
+   "name": "Dallas",
+   "kind": "town",
+   "lat": 32.7767,
+   "lng": -96.797,
+   "state": "TX",
+   "tz": "America/Chicago",
+   "desc": "Trip origin and final destination."
+  },
+  "roswell": {
+   "id": "roswell",
+   "name": "Roswell",
+   "kind": "town",
+   "lat": 33.3943,
+   "lng": -104.523,
+   "state": "NM",
+   "tz": "America/Denver",
+   "desc": "Day 1 overnight target. Pecos Valley town; UFO Museum downtown."
+  },
+  "capitan": {
+   "id": "capitan",
+   "name": "Capitan",
+   "kind": "town",
+   "lat": 33.5451,
+   "lng": -105.5725,
+   "state": "NM",
+   "tz": "America/Denver",
+   "desc": "Small mountain town (6,350 ft), home of Smokey Bear Historical Park."
+  },
+  "alamogordo": {
+   "id": "alamogordo",
+   "name": "Alamogordo",
+   "kind": "town",
+   "lat": 32.8995,
+   "lng": -105.9603,
+   "state": "NM",
+   "tz": "America/Denver",
+   "desc": "Gateway town for White Sands; Tesla Supercharger in town."
+  },
+  "las_cruces": {
+   "id": "las_cruces",
+   "name": "Las Cruces",
+   "kind": "town",
+   "lat": 32.3199,
+   "lng": -106.7637,
+   "state": "NM",
+   "tz": "America/Denver"
+  },
+  "deming": {
+   "id": "deming",
+   "name": "Deming",
+   "kind": "town",
+   "lat": 32.2687,
+   "lng": -107.7586,
+   "state": "NM",
+   "tz": "America/Denver",
+   "desc": "Alternative Day 2 overnight on I-10."
+  },
+  "lordsburg": {
+   "id": "lordsburg",
+   "name": "Lordsburg",
+   "kind": "town",
+   "lat": 32.3504,
+   "lng": -108.7087,
+   "state": "NM",
+   "tz": "America/Denver",
+   "desc": "Alternative Day 2 overnight on I-10."
+  },
+  "willcox": {
+   "id": "willcox",
+   "name": "Willcox",
+   "kind": "town",
+   "lat": 32.2529,
+   "lng": -109.832,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "desc": "Day 2 overnight target; ~36 road miles from Chiricahua."
+  },
+  "benson": {
+   "id": "benson",
+   "name": "Benson",
+   "kind": "town",
+   "lat": 31.9679,
+   "lng": -110.2943,
+   "state": "AZ",
+   "tz": "America/Phoenix"
+  },
+  "tucson": {
+   "id": "tucson",
+   "name": "Tucson",
+   "kind": "town",
+   "lat": 32.2226,
+   "lng": -110.9747,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "desc": "Day 3 fallback overnight."
+  },
+  "casa_grande": {
+   "id": "casa_grande",
+   "name": "Casa Grande",
+   "kind": "town",
+   "lat": 32.8795,
+   "lng": -111.7574,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "desc": "Day 3 fallback overnight."
+  },
+  "gila_bend": {
+   "id": "gila_bend",
+   "name": "Gila Bend",
+   "kind": "town",
+   "lat": 32.9478,
+   "lng": -112.7168,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "desc": "Day 3 overnight target. Small desert town at the I-8 / AZ-85 junction."
+  },
+  "dateland": {
+   "id": "dateland",
+   "name": "Dateland",
+   "kind": "town",
+   "lat": 32.7989,
+   "lng": -113.5419,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx",
+   "desc": "I-8 travel center (date shakes) with a large Supercharger."
+  },
+  "yuma": {
+   "id": "yuma",
+   "name": "Yuma",
+   "kind": "town",
+   "lat": 32.6927,
+   "lng": -114.6277,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "desc": "Day 3 stretch target; cuts ~115 mi off Day 4."
+  },
+  "el_centro": {
+   "id": "el_centro",
+   "name": "El Centro",
+   "kind": "town",
+   "lat": 32.792,
+   "lng": -115.5631,
+   "state": "CA",
+   "tz": "America/Los_Angeles"
+  },
+  "palm_springs": {
+   "id": "palm_springs",
+   "name": "Palm Springs",
+   "kind": "town",
+   "lat": 33.8303,
+   "lng": -116.5453,
+   "state": "CA",
+   "tz": "America/Los_Angeles"
+  },
+  "lone_pine": {
+   "id": "lone_pine",
+   "name": "Lone Pine",
+   "kind": "town",
+   "lat": 36.606,
+   "lng": -118.0629,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "desc": "Owens Valley town below Mt. Whitney; gateway to Alabama Hills."
+  },
+  "beatty": {
+   "id": "beatty",
+   "name": "Beatty",
+   "kind": "town",
+   "lat": 36.9086,
+   "lng": -116.759,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "desc": "Nevada gateway ~35 mi from Furnace Creek. Supercharger on site at Stagecoach Hotel."
+  },
+  "pahrump": {
+   "id": "pahrump",
+   "name": "Pahrump",
+   "kind": "town",
+   "lat": 36.2083,
+   "lng": -115.9839,
+   "state": "NV",
+   "tz": "America/Los_Angeles"
+  },
+  "shoshone": {
+   "id": "shoshone",
+   "name": "Shoshone",
+   "kind": "town",
+   "lat": 35.973,
+   "lng": -116.27,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx"
+  },
+  "baker": {
+   "id": "baker",
+   "name": "Baker",
+   "kind": "town",
+   "lat": 35.265,
+   "lng": -116.073,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "desc": "I-15 town; very large Supercharger. North gateway to Mojave National Preserve via Kelbaker Rd."
+  },
+  "henderson": {
+   "id": "henderson",
+   "name": "Henderson",
+   "kind": "town",
+   "lat": 36.0395,
+   "lng": -114.9817,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "desc": "Las Vegas outskirts option, away from Strip fireworks."
+  },
+  "summerlin": {
+   "id": "summerlin",
+   "name": "Summerlin (west Las Vegas)",
+   "kind": "town",
+   "lat": 36.159,
+   "lng": -115.328,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "desc": "Closest Las Vegas area to Red Rock Canyon; ~15 mi from Strip fireworks."
+  },
+  "las_vegas": {
+   "id": "las_vegas",
+   "name": "Las Vegas",
+   "kind": "town",
+   "lat": 36.1699,
+   "lng": -115.1398,
+   "state": "NV",
+   "tz": "America/Los_Angeles"
+  },
+  "kingman": {
+   "id": "kingman",
+   "name": "Kingman",
+   "kind": "town",
+   "lat": 35.1894,
+   "lng": -114.053,
+   "state": "AZ",
+   "tz": "America/Phoenix"
+  },
+  "flagstaff": {
+   "id": "flagstaff",
+   "name": "Flagstaff",
+   "kind": "town",
+   "lat": 35.1983,
+   "lng": -111.6513,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "desc": "Day 14 overnight target at ~7,000 ft. Snow and ice are common in early January."
+  },
+  "albuquerque": {
+   "id": "albuquerque",
+   "name": "Albuquerque",
+   "kind": "town",
+   "lat": 35.0844,
+   "lng": -106.6504,
+   "state": "NM",
+   "tz": "America/Denver",
+   "desc": "Possible split point for the long Day 15 drive."
+  },
+  "tucumcari": {
+   "id": "tucumcari",
+   "name": "Tucumcari",
+   "kind": "town",
+   "lat": 35.1717,
+   "lng": -103.725,
+   "state": "NM",
+   "tz": "America/Denver"
+  },
+  "amarillo": {
+   "id": "amarillo",
+   "name": "Amarillo",
+   "kind": "town",
+   "lat": 35.222,
+   "lng": -101.8313,
+   "state": "TX",
+   "tz": "America/Chicago",
+   "desc": "Day 15 overnight target."
+  },
+  "julian": {
+   "id": "julian",
+   "name": "Julian",
+   "kind": "town",
+   "lat": 33.0786,
+   "lng": -116.602,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "optional": true,
+   "desc": "Historic gold-rush mountain town (4,200 ft) known for apple pie. No longer a required overnight."
+  },
+  "idyllwild": {
+   "id": "idyllwild",
+   "name": "Idyllwild",
+   "kind": "town",
+   "lat": 33.74,
+   "lng": -116.7187,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "optional": true,
+   "desc": "Dog-friendly mountain village in the San Jacinto Mountains (5,400 ft). Possible Day 9 detour."
+  },
+  "pioneertown": {
+   "id": "pioneertown",
+   "name": "Pioneertown",
+   "kind": "town",
+   "lat": 34.1564,
+   "lng": -116.4964,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "optional": true,
+   "desc": "1940s Western movie-set town; Mane Street is walkable with dogs."
+  },
+  "coronado": {
+   "id": "coronado",
+   "name": "Coronado",
+   "kind": "town",
+   "lat": 32.6859,
+   "lng": -117.1831,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "desc": "Island-like city across the bay; historic Orange Ave and Hotel del Coronado."
+  },
+  "del_mar": {
+   "id": "del_mar",
+   "name": "Del Mar",
+   "kind": "town",
+   "lat": 32.9595,
+   "lng": -117.2653,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "optional": true
+  },
+  "encinitas": {
+   "id": "encinitas",
+   "name": "Encinitas",
+   "kind": "town",
+   "lat": 33.037,
+   "lng": -117.292,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "optional": true
+  },
+  "laguna_beach": {
+   "id": "laguna_beach",
+   "name": "Laguna Beach",
+   "kind": "town",
+   "lat": 33.5427,
+   "lng": -117.7854,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "optional": true
+  },
+  "bisbee": {
+   "id": "bisbee",
+   "name": "Bisbee",
+   "kind": "town",
+   "lat": 31.4482,
+   "lng": -109.9284,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "optional": true,
+   "desc": "Previously visited and enjoyed. ~70 mi detour from Willcox."
+  },
+  "sedona": {
+   "id": "sedona",
+   "name": "Sedona",
+   "kind": "town",
+   "lat": 34.8697,
+   "lng": -111.761,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "optional": true,
+   "desc": "Previously visited and enjoyed. ~30 mi south of Flagstaff via AZ-89A (Oak Creek Canyon can ice in winter)."
+  },
+  "smokey_bear": {
+   "id": "smokey_bear",
+   "name": "Smokey Bear Historical Park",
+   "kind": "park",
+   "lat": 33.5446,
+   "lng": -105.5765,
+   "state": "NM",
+   "tz": "America/Denver",
+   "coord": "approx",
+   "priority": "high",
+   "address": "118 W Smokey Bear Blvd, Capitan, NM 88316",
+   "website": "https://www.emnrd.nm.gov/sfd/smokey-bear-historical-park/",
+   "agency": "NM State Forestry"
+  },
+  "white_sands": {
+   "id": "white_sands",
+   "name": "White Sands National Park",
+   "kind": "park",
+   "lat": 32.7797,
+   "lng": -106.1718,
+   "state": "NM",
+   "tz": "America/Denver",
+   "priority": "high",
+   "address": "Visitor Center, 19955 US-70, Alamogordo, NM",
+   "website": "https://www.nps.gov/whsa/",
+   "agency": "NPS"
+  },
+  "chiricahua": {
+   "id": "chiricahua",
+   "name": "Chiricahua National Monument",
+   "kind": "park",
+   "lat": 32.0067,
+   "lng": -109.3565,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "priority": "high",
+   "address": "Visitor Center, 12856 E Rhyolite Creek Rd, Willcox, AZ",
+   "website": "https://www.nps.gov/chir/",
+   "agency": "NPS"
+  },
+  "fort_bowie": {
+   "id": "fort_bowie",
+   "name": "Fort Bowie National Historic Site",
+   "kind": "park",
+   "lat": 32.1467,
+   "lng": -109.4359,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx",
+   "optional": true,
+   "website": "https://www.nps.gov/fobo/",
+   "agency": "NPS"
+  },
+  "imperial_dunes": {
+   "id": "imperial_dunes",
+   "name": "Imperial Sand Dunes — Osborne Overlook",
+   "kind": "park",
+   "lat": 32.995,
+   "lng": -115.135,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "priority": "high",
+   "address": "CA-78 east of Brawley (Glamis area)",
+   "website": "https://www.blm.gov/visit/imperial-sand-dunes",
+   "agency": "BLM"
+  },
+  "imperial_dunes_i8": {
+   "id": "imperial_dunes_i8",
+   "name": "Imperial Sand Dunes — Buttercup / I-8 viewing area",
+   "kind": "park",
+   "lat": 32.724,
+   "lng": -114.865,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true,
+   "desc": "Dunes right beside I-8 west of Yuma; the lowest-detour way to see the dunes.",
+   "website": "https://www.blm.gov/visit/imperial-sand-dunes",
+   "agency": "BLM"
+  },
+  "joshua_tree": {
+   "id": "joshua_tree",
+   "name": "Joshua Tree National Park — West Entrance",
+   "kind": "park",
+   "lat": 34.0787,
+   "lng": -116.388,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "priority": "high",
+   "website": "https://www.nps.gov/jotr/",
+   "agency": "NPS"
+  },
+  "death_valley": {
+   "id": "death_valley",
+   "name": "Death Valley — Furnace Creek Visitor Center",
+   "kind": "park",
+   "lat": 36.4617,
+   "lng": -116.8656,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "priority": "high",
+   "website": "https://www.nps.gov/deva/",
+   "agency": "NPS"
+  },
+  "mojave": {
+   "id": "mojave",
+   "name": "Mojave National Preserve — Kelso Depot",
+   "kind": "park",
+   "lat": 35.0125,
+   "lng": -115.6536,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "priority": "high",
+   "website": "https://www.nps.gov/moja/",
+   "agency": "NPS"
+  },
+  "red_rock": {
+   "id": "red_rock",
+   "name": "Red Rock Canyon NCA — Visitor Center",
+   "kind": "park",
+   "lat": 36.1355,
+   "lng": -115.4275,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "priority": "high",
+   "website": "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+   "agency": "BLM"
+  },
+  "alabama_hills": {
+   "id": "alabama_hills",
+   "name": "Alabama Hills National Scenic Area",
+   "kind": "park",
+   "lat": 36.6106,
+   "lng": -118.1251,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true,
+   "provisional": true,
+   "website": "https://www.blm.gov/visit/alabama-hills",
+   "agency": "BLM"
+  },
+  "wh_boardwalk": {
+   "id": "wh_boardwalk",
+   "name": "Interdune Boardwalk",
+   "kind": "hike",
+   "lat": 32.807,
+   "lng": -106.256,
+   "state": "NM",
+   "tz": "America/Denver",
+   "coord": "approx",
+   "parent": "white_sands"
+  },
+  "wh_alkali": {
+   "id": "wh_alkali",
+   "name": "Alkali Flat Trailhead",
+   "kind": "hike",
+   "lat": 32.813,
+   "lng": -106.292,
+   "state": "NM",
+   "tz": "America/Denver",
+   "coord": "approx",
+   "parent": "white_sands"
+  },
+  "massai_point": {
+   "id": "massai_point",
+   "name": "Massai Point",
+   "kind": "view",
+   "lat": 32.03,
+   "lng": -109.327,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx",
+   "parent": "chiricahua"
+  },
+  "faraway_ranch": {
+   "id": "faraway_ranch",
+   "name": "Faraway Ranch",
+   "kind": "attraction",
+   "lat": 32.006,
+   "lng": -109.371,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx",
+   "parent": "chiricahua"
+  },
+  "ob_dog_beach": {
+   "id": "ob_dog_beach",
+   "name": "Ocean Beach Dog Beach",
+   "kind": "beach",
+   "lat": 32.7503,
+   "lng": -117.2508,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "website": "https://www.sandiego.gov/lifeguards/beaches/dogbeach"
+  },
+  "sunset_cliffs": {
+   "id": "sunset_cliffs",
+   "name": "Sunset Cliffs Natural Park",
+   "kind": "view",
+   "lat": 32.7189,
+   "lng": -117.2556,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "website": "https://www.sandiego.gov/park-and-recreation/parks/regional/shoreline/sunset"
+  },
+  "la_jolla_cove": {
+   "id": "la_jolla_cove",
+   "name": "La Jolla Cove",
+   "kind": "beach",
+   "lat": 32.8504,
+   "lng": -117.2717,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "optional": true
+  },
+  "coronado_dog_beach": {
+   "id": "coronado_dog_beach",
+   "name": "Coronado Dog Beach",
+   "kind": "beach",
+   "lat": 32.6869,
+   "lng": -117.1886,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "website": "https://www.coronado.ca.us/"
+  },
+  "hotel_del": {
+   "id": "hotel_del",
+   "name": "Hotel del Coronado",
+   "kind": "attraction",
+   "lat": 32.6807,
+   "lng": -117.1786,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "website": "https://www.hoteldel.com/"
+  },
+  "del_mar_dog_beach": {
+   "id": "del_mar_dog_beach",
+   "name": "Del Mar North Beach (Dog Beach)",
+   "kind": "beach",
+   "lat": 32.979,
+   "lng": -117.2735,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true
+  },
+  "moonlight_beach": {
+   "id": "moonlight_beach",
+   "name": "Encinitas — Moonlight Beach & downtown 101",
+   "kind": "beach",
+   "lat": 33.0478,
+   "lng": -117.2972,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true
+  },
+  "laguna_main": {
+   "id": "laguna_main",
+   "name": "Laguna Beach — Main Beach & Heisler Park",
+   "kind": "beach",
+   "lat": 33.542,
+   "lng": -117.784,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true
+  },
+  "ernie_maxwell": {
+   "id": "ernie_maxwell",
+   "name": "Ernie Maxwell Scenic Trail (Humber Park)",
+   "kind": "hike",
+   "lat": 33.7637,
+   "lng": -116.686,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true
+  },
+  "ps_downtown": {
+   "id": "ps_downtown",
+   "name": "Palm Canyon Drive (downtown Palm Springs)",
+   "kind": "attraction",
+   "lat": 33.8236,
+   "lng": -116.5466,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx"
+  },
+  "ps_tram": {
+   "id": "ps_tram",
+   "name": "Palm Springs Aerial Tramway",
+   "kind": "attraction",
+   "lat": 33.837,
+   "lng": -116.614,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true,
+   "website": "https://pstramway.com/"
+  },
+  "hidden_valley": {
+   "id": "hidden_valley",
+   "name": "Hidden Valley (Joshua Tree)",
+   "kind": "hike",
+   "lat": 34.0123,
+   "lng": -116.168,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "joshua_tree"
+  },
+  "keys_view": {
+   "id": "keys_view",
+   "name": "Keys View",
+   "kind": "view",
+   "lat": 33.9268,
+   "lng": -116.1873,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "joshua_tree"
+  },
+  "cholla": {
+   "id": "cholla",
+   "name": "Cholla Cactus Garden",
+   "kind": "view",
+   "lat": 33.9254,
+   "lng": -115.9289,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "joshua_tree"
+  },
+  "oasis_mara": {
+   "id": "oasis_mara",
+   "name": "Oasis of Mara (Oasis Visitor Center)",
+   "kind": "hike",
+   "lat": 34.1356,
+   "lng": -116.0398,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "joshua_tree"
+  },
+  "mobius_arch": {
+   "id": "mobius_arch",
+   "name": "Mobius Arch Loop Trailhead",
+   "kind": "hike",
+   "lat": 36.6106,
+   "lng": -118.1251,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "alabama_hills",
+   "provisional": true
+  },
+  "father_crowley": {
+   "id": "father_crowley",
+   "name": "Father Crowley Vista Point",
+   "kind": "view",
+   "lat": 36.3555,
+   "lng": -117.544,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "death_valley"
+  },
+  "mesquite_dunes": {
+   "id": "mesquite_dunes",
+   "name": "Mesquite Flat Sand Dunes",
+   "kind": "view",
+   "lat": 36.6066,
+   "lng": -117.1153,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "death_valley"
+  },
+  "badwater": {
+   "id": "badwater",
+   "name": "Badwater Basin",
+   "kind": "view",
+   "lat": 36.2303,
+   "lng": -116.767,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "death_valley"
+  },
+  "zabriskie": {
+   "id": "zabriskie",
+   "name": "Zabriskie Point",
+   "kind": "view",
+   "lat": 36.4204,
+   "lng": -116.8105,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "death_valley"
+  },
+  "dantes_view": {
+   "id": "dantes_view",
+   "name": "Dante's View",
+   "kind": "view",
+   "lat": 36.2208,
+   "lng": -116.7266,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "death_valley",
+   "optional": true
+  },
+  "rhyolite": {
+   "id": "rhyolite",
+   "name": "Rhyolite ghost town & Goldwell Open Air Museum",
+   "kind": "attraction",
+   "lat": 36.9,
+   "lng": -116.828,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true
+  },
+  "kelso_dunes": {
+   "id": "kelso_dunes",
+   "name": "Kelso Dunes Trailhead",
+   "kind": "hike",
+   "lat": 34.9065,
+   "lng": -115.7305,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "mojave"
+  },
+  "hole_in_wall": {
+   "id": "hole_in_wall",
+   "name": "Hole-in-the-Wall (Rings Loop)",
+   "kind": "hike",
+   "lat": 35.0445,
+   "lng": -115.396,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "mojave",
+   "optional": true
+  },
+  "calico_tanks": {
+   "id": "calico_tanks",
+   "name": "Calico Tanks Trailhead (Sandstone Quarry)",
+   "kind": "hike",
+   "lat": 36.164,
+   "lng": -115.451,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "red_rock"
+  },
+  "moenkopi": {
+   "id": "moenkopi",
+   "name": "Moenkopi Loop (at Visitor Center)",
+   "kind": "hike",
+   "lat": 36.1355,
+   "lng": -115.4275,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "parent": "red_rock"
+  },
+  "ufo_museum": {
+   "id": "ufo_museum",
+   "name": "International UFO Museum",
+   "kind": "attraction",
+   "lat": 33.3946,
+   "lng": -104.5225,
+   "state": "NM",
+   "tz": "America/Denver",
+   "coord": "approx",
+   "optional": true
+  },
+  "cadillac_ranch": {
+   "id": "cadillac_ranch",
+   "name": "Cadillac Ranch",
+   "kind": "attraction",
+   "lat": 35.1872,
+   "lng": -101.9871,
+   "state": "TX",
+   "tz": "America/Chicago",
+   "coord": "approx",
+   "optional": true
+  },
+  "buffalo_park": {
+   "id": "buffalo_park",
+   "name": "Buffalo Park (Flagstaff)",
+   "kind": "hike",
+   "lat": 35.2245,
+   "lng": -111.634,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx",
+   "optional": true
+  },
+  "pappy": {
+   "id": "pappy",
+   "name": "Pappy & Harriet's",
+   "kind": "restaurant",
+   "lat": 34.156,
+   "lng": -116.497,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true
+  },
+  "julian_pie": {
+   "id": "julian_pie",
+   "name": "Julian Pie Company",
+   "kind": "restaurant",
+   "lat": 33.078,
+   "lng": -116.601,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "optional": true
+  },
+  "h_oceanvilla": {
+   "id": "h_oceanvilla",
+   "name": "Ocean Villa Inn",
+   "kind": "hotel",
+   "lat": 32.7489,
+   "lng": -117.2496,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "address": "5142 W Point Loma Blvd, San Diego, CA 92107"
+  },
+  "h_rowan": {
+   "id": "h_rowan",
+   "name": "Kimpton Rowan Palm Springs",
+   "kind": "hotel",
+   "lat": 33.8228,
+   "lng": -116.5469,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "address": "100 W Tahquitz Canyon Way, Palm Springs, CA 92262"
+  },
+  "h_hiex_roswell": {
+   "id": "h_hiex_roswell",
+   "name": "Holiday Inn Express & Suites Roswell",
+   "kind": "hotel",
+   "lat": 33.43,
+   "lng": -104.523,
+   "state": "NM",
+   "tz": "America/Denver",
+   "coord": "approx"
+  },
+  "h_studio6_willcox": {
+   "id": "h_studio6_willcox",
+   "name": "Studio 6 Suites Willcox",
+   "kind": "hotel",
+   "lat": 32.26,
+   "lng": -109.84,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx"
+  },
+  "h_redroof_gilabend": {
+   "id": "h_redroof_gilabend",
+   "name": "Red Roof Inn Gila Bend",
+   "kind": "hotel",
+   "lat": 32.948,
+   "lng": -112.706,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx",
+   "address": "1044 E Pima St, Gila Bend, AZ"
+  },
+  "h_gilabend_lodge": {
+   "id": "h_gilabend_lodge",
+   "name": "Gila Bend Lodge",
+   "kind": "hotel",
+   "lat": 32.947,
+   "lng": -112.72,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx"
+  },
+  "h_home2_yuma": {
+   "id": "h_home2_yuma",
+   "name": "Home2 Suites by Hilton Yuma Pivot Point",
+   "kind": "hotel",
+   "lat": 32.7266,
+   "lng": -114.6236,
+   "state": "AZ",
+   "tz": "America/Phoenix",
+   "coord": "approx",
+   "address": "310 N Madison Ave, Yuma, AZ"
+  },
+  "h_dowvilla": {
+   "id": "h_dowvilla",
+   "name": "Dow Villa Motel",
+   "kind": "hotel",
+   "lat": 36.604,
+   "lng": -118.062,
+   "state": "CA",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "address": "310 S Main St, Lone Pine, CA 93545"
+  },
+  "h_stagecoach": {
+   "id": "h_stagecoach",
+   "name": "Stagecoach Hotel & Casino",
+   "kind": "hotel",
+   "lat": 36.903,
+   "lng": -116.75,
+   "state": "NV",
+   "tz": "America/Los_Angeles",
+   "coord": "approx",
+   "address": "900 E US-95, Beatty, NV"
+  },
+  "h_hiex_amarillo": {
+   "id": "h_hiex_amarillo",
+   "name": "Holiday Inn Express Amarillo (IHG listing \"amarl\")",
+   "kind": "hotel",
+   "lat": 35.19,
+   "lng": -101.85,
+   "state": "TX",
+   "tz": "America/Chicago",
+   "coord": "approx"
+  }
+ },
+ "activities": {
+  "a_smokey": {
+   "id": "a_smokey",
+   "name": "Smokey Bear Historical Park & grave site",
+   "placeId": "smokey_bear",
+   "category": "historic",
+   "priority": "must",
+   "durationMin": 60,
+   "fee": "Small admission fee reported (~$2) — verify",
+   "hours": "Reported 9:00–4:30 daily; closed some holidays. Sunday Dec 20 hours: verify.",
+   "desc": "Museum and grounds about the real Smokey Bear, rescued from the 1950 Capitan Gap fire; his grave is in the park garden.",
+   "dog": {
+    "status": "unverified",
+    "notes": "Outdoor grounds may allow leashed dogs; dogs are generally not allowed inside museum buildings. Confirm with NM State Forestry.",
+    "buildings": "Likely no dogs inside (verify)"
+   },
+   "sources": [
+    {
+     "label": "NM EMNRD — Smokey Bear Historical Park",
+     "url": "https://www.emnrd.nm.gov/sfd/smokey-bear-historical-park/",
+     "kind": "official",
+     "checked": "2026-11-28",
+     "note": "Hours, fee and pet rules not yet confirmed"
+    }
+   ],
+   "verify": "unverified"
+  },
+  "a_whsa_drive": {
+   "id": "a_whsa_drive",
+   "name": "Dunes Drive scenic drive",
+   "placeId": "white_sands",
+   "category": "scenic",
+   "priority": "must",
+   "durationMin": 60,
+   "fee": "$25 per vehicle (America the Beautiful pass accepted) — verify",
+   "reservation": "None. Dunes Drive and US-70 can close for up to ~3 hours during White Sands Missile Range tests; check the NPS closure calendar.",
+   "desc": "8-mile drive into the gypsum dune field with pullouts and picnic areas.",
+   "dog": {
+    "status": "full",
+    "leash": "Leash required (6 ft max)",
+    "notes": "White Sands is one of the most dog-friendly NPS units: leashed pets are allowed on all trails. Pick up waste; gypsum gets cold in December mornings."
+   },
+   "sources": [
+    {
+     "label": "NPS White Sands — Pets",
+     "url": "https://www.nps.gov/whsa/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28",
+     "note": "Policy from general knowledge of NPS page; re-check"
+    },
+    {
+     "label": "NPS White Sands — Park closures",
+     "url": "https://www.nps.gov/whsa/planyourvisit/park-closures.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ],
+   "verify": "reported"
+  },
+  "a_whsa_boardwalk": {
+   "id": "a_whsa_boardwalk",
+   "name": "Interdune Boardwalk",
+   "placeId": "wh_boardwalk",
+   "category": "hiking",
+   "priority": "preferred",
+   "durationMin": 30,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required"
+   },
+   "hike": {
+    "distanceMi": 0.4,
+    "gainFt": 0,
+    "difficulty": "Easy",
+    "timeH": 0.5,
+    "type": "Out-and-back",
+    "surface": "Boardwalk",
+    "winter": "None notable",
+    "safety": "Accessible"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS White Sands — Trails",
+     "url": "https://www.nps.gov/whsa/planyourvisit/trails.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_whsa_alkali": {
+   "id": "a_whsa_alkali",
+   "name": "Alkali Flat Trail",
+   "placeId": "wh_alkali",
+   "category": "hiking",
+   "priority": "optional",
+   "durationMin": 150,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required",
+    "notes": "Strenuous in soft sand; carry water for dogs."
+   },
+   "hike": {
+    "distanceMi": 5,
+    "gainFt": 300,
+    "difficulty": "Strenuous",
+    "timeH": 2.5,
+    "type": "Loop (marked posts)",
+    "surface": "Gypsum sand dunes",
+    "winter": "Cold wind; short daylight",
+    "safety": "Easy to get disoriented; turn back if visibility drops"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS White Sands — Trails",
+     "url": "https://www.nps.gov/whsa/planyourvisit/trails.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_chir_drive": {
+   "id": "a_chir_drive",
+   "name": "Bonita Canyon Drive to Massai Point",
+   "placeId": "massai_point",
+   "category": "scenic",
+   "priority": "must",
+   "durationMin": 60,
+   "fee": "No entrance fee reported — verify",
+   "desc": "8-mile paved road climbing to Massai Point (6,870 ft) with views over the rhyolite pinnacles.",
+   "dog": {
+    "status": "partial",
+    "notes": "Dogs fine at overlooks and parking areas on leash; most trails from Massai Point (Echo Canyon, Heart of Rocks) do not allow pets."
+   },
+   "seasonal": "Snow/ice can close the upper road in winter storms",
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Chiricahua — Pets",
+     "url": "https://www.nps.gov/chir/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28",
+     "note": "Trail list to re-check"
+    }
+   ]
+  },
+  "a_chir_faraway": {
+   "id": "a_chir_faraway",
+   "name": "Faraway Ranch & Silver Spur Meadow trails",
+   "placeId": "faraway_ranch",
+   "category": "hiking",
+   "priority": "preferred",
+   "durationMin": 75,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required",
+    "notes": "These lower-canyon trails are reported as the pet-permitted trails at Chiricahua."
+   },
+   "hike": {
+    "distanceMi": 1.5,
+    "gainFt": 100,
+    "difficulty": "Easy",
+    "timeH": 1,
+    "type": "Network",
+    "surface": "Dirt path",
+    "winter": "Usually snow-free",
+    "safety": "Mountain lion country — keep dogs close"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Chiricahua — Pets",
+     "url": "https://www.nps.gov/chir/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_chir_echo": {
+   "id": "a_chir_echo",
+   "name": "Echo Canyon Loop (no dogs)",
+   "placeId": "massai_point",
+   "category": "hiking",
+   "priority": "backup",
+   "durationMin": 120,
+   "dog": {
+    "status": "none",
+    "notes": "Pets not permitted on this trail (reported). Would require leaving the dogs — not recommended."
+   },
+   "hike": {
+    "distanceMi": 3.3,
+    "gainFt": 500,
+    "difficulty": "Moderate",
+    "timeH": 2,
+    "type": "Loop",
+    "surface": "Rock and dirt",
+    "winter": "Icy patches in shade",
+    "safety": "Steep drop-offs"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Chiricahua — Pets",
+     "url": "https://www.nps.gov/chir/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_fobo": {
+   "id": "a_fobo",
+   "name": "Fort Bowie trail",
+   "placeId": "fort_bowie",
+   "category": "hiking",
+   "priority": "optional",
+   "durationMin": 120,
+   "dog": {
+    "status": "unverified",
+    "notes": "Leashed pets reported allowed; verify."
+   },
+   "hike": {
+    "distanceMi": 3,
+    "gainFt": 400,
+    "difficulty": "Moderate",
+    "timeH": 1.5,
+    "type": "Out-and-back",
+    "surface": "Dirt trail",
+    "winter": "Gravel access road can be muddy",
+    "safety": "Carry water"
+   },
+   "verify": "unverified",
+   "sources": [
+    {
+     "label": "NPS Fort Bowie",
+     "url": "https://www.nps.gov/fobo/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_isd": {
+   "id": "a_isd",
+   "name": "Osborne Overlook & dune walk",
+   "placeId": "imperial_dunes",
+   "category": "scenic",
+   "priority": "must",
+   "durationMin": 75,
+   "desc": "Largest dune system in California (Algodones Dunes). Osborne Overlook on CA-78 gives the classic view; short walks onto the sand.",
+   "reservation": "BLM requires a recreation permit for vehicles within the Imperial Sand Dunes Recreation Area in season (Oct–Apr). Confirm whether a day-use stop at the overlook needs one (recreation.gov).",
+   "dog": {
+    "status": "full",
+    "leash": "Leash recommended; BLM land",
+    "notes": "Holiday weeks bring heavy off-highway-vehicle traffic and noise; keep dogs clear of OHV routes."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "BLM — Imperial Sand Dunes",
+     "url": "https://www.blm.gov/visit/imperial-sand-dunes",
+     "kind": "official",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "Recreation.gov — ISDRA permits",
+     "url": "https://www.recreation.gov/",
+     "kind": "official",
+     "checked": "2026-11-28",
+     "note": "Search \"Imperial Sand Dunes\" for permit terms"
+    }
+   ]
+  },
+  "a_isd_i8": {
+   "id": "a_isd_i8",
+   "name": "Buttercup / I-8 dunes stop",
+   "placeId": "imperial_dunes_i8",
+   "category": "scenic",
+   "priority": "backup",
+   "durationMin": 40,
+   "desc": "Lower-detour backup if Day 4 runs long.",
+   "dog": {
+    "status": "full",
+    "leash": "Leash recommended"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "BLM — Imperial Sand Dunes",
+     "url": "https://www.blm.gov/visit/imperial-sand-dunes",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_ob_dogbeach": {
+   "id": "a_ob_dogbeach",
+   "name": "Ocean Beach Dog Beach",
+   "placeId": "ob_dog_beach",
+   "category": "beach",
+   "priority": "must",
+   "durationMin": 90,
+   "hours": "Open 24 hours (reported)",
+   "dog": {
+    "status": "full",
+    "offLeash": "Off-leash beach at any hour (reported)",
+    "notes": "A short walk from Ocean Villa Inn."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "City of San Diego — Dog Beach",
+     "url": "https://www.sandiego.gov/lifeguards/beaches/dogbeach",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_sunset_cliffs": {
+   "id": "a_sunset_cliffs",
+   "name": "Sunset Cliffs walk at sunset",
+   "placeId": "sunset_cliffs",
+   "category": "viewpoint",
+   "priority": "preferred",
+   "durationMin": 60,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required (reported)",
+    "notes": "Unfenced, eroding cliff edges — keep dogs on a short leash."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "City of San Diego — Sunset Cliffs",
+     "url": "https://www.sandiego.gov/park-and-recreation/parks/regional/shoreline/sunset",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_lajolla": {
+   "id": "a_lajolla",
+   "name": "La Jolla Cove & coastal walk",
+   "placeId": "la_jolla_cove",
+   "category": "beach",
+   "priority": "optional",
+   "durationMin": 120,
+   "dog": {
+    "status": "partial",
+    "notes": "San Diego city beaches restrict dogs during daytime hours; Coast Walk sidewalks are fine on leash. Sea lions/seals: keep dogs well back."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "City of San Diego — Dogs on beaches",
+     "url": "https://www.sandiego.gov/lifeguards/beaches/dogs",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_coronado_dogbeach": {
+   "id": "a_coronado_dogbeach",
+   "name": "Coronado Dog Beach",
+   "placeId": "coronado_dog_beach",
+   "category": "beach",
+   "priority": "must",
+   "durationMin": 75,
+   "dog": {
+    "status": "full",
+    "offLeash": "Off-leash area (reported)"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "City of Coronado",
+     "url": "https://www.coronado.ca.us/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_coronado_town": {
+   "id": "a_coronado_town",
+   "name": "Orange Avenue historic downtown",
+   "placeId": "coronado",
+   "category": "town",
+   "priority": "preferred",
+   "durationMin": 90,
+   "dog": {
+    "status": "full",
+    "notes": "Sidewalks and many patios; shops vary."
+   },
+   "verify": "reported"
+  },
+  "a_hotel_del": {
+   "id": "a_hotel_del",
+   "name": "Hotel del Coronado Christmas atmosphere",
+   "placeId": "hotel_del",
+   "category": "holiday",
+   "priority": "preferred",
+   "durationMin": 60,
+   "hours": "Christmas Eve events and access: verify",
+   "dog": {
+    "status": "partial",
+    "notes": "Grounds walk likely fine; dogs generally not allowed in restaurants or indoor areas (verify)."
+   },
+   "verify": "unverified",
+   "sources": [
+    {
+     "label": "Hotel del Coronado",
+     "url": "https://www.hoteldel.com/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_xmas_eve_dinner": {
+   "id": "a_xmas_eve_dinner",
+   "name": "Christmas Eve dinner (reservation needed)",
+   "placeId": "coronado",
+   "category": "restaurant",
+   "priority": "must",
+   "durationMin": 120,
+   "reservation": "Book early — holiday seatings fill. Dog-friendly patio options to research.",
+   "dog": {
+    "status": "unverified",
+    "notes": "Decide: patio with dogs, or dogs rest at Ocean Villa Inn (check unattended-pet rule)."
+   },
+   "verify": "unverified"
+  },
+  "a_xmas_meal": {
+   "id": "a_xmas_meal",
+   "name": "Christmas Day meal",
+   "placeId": "h_oceanvilla",
+   "category": "restaurant",
+   "priority": "must",
+   "durationMin": 120,
+   "reservation": "Many restaurants close Dec 25. Confirm Christmas Day hours and book.",
+   "dog": {
+    "status": "unverified"
+   },
+   "verify": "unverified"
+  },
+  "a_del_mar": {
+   "id": "a_del_mar",
+   "name": "Del Mar Dog Beach",
+   "placeId": "del_mar_dog_beach",
+   "category": "beach",
+   "priority": "preferred",
+   "durationMin": 75,
+   "dog": {
+    "status": "full",
+    "offLeash": "Reported off-leash in the off-season (approx. mid-Sept to mid-June) — verify",
+    "seasonal": "Seasonal rules"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "City of Del Mar",
+     "url": "https://www.delmar.ca.us/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_encinitas": {
+   "id": "a_encinitas",
+   "name": "Encinitas downtown & coastal overlooks",
+   "placeId": "moonlight_beach",
+   "category": "town",
+   "priority": "preferred",
+   "durationMin": 90,
+   "dog": {
+    "status": "partial",
+    "notes": "Dogs are not allowed on most Encinitas beaches (reported); downtown Highway 101 sidewalks are fine."
+   },
+   "verify": "reported"
+  },
+  "a_laguna": {
+   "id": "a_laguna",
+   "name": "Laguna Beach — Heisler Park & Main Beach",
+   "placeId": "laguna_main",
+   "category": "beach",
+   "priority": "optional",
+   "durationMin": 120,
+   "dog": {
+    "status": "partial",
+    "notes": "Seasonal beach hours for dogs (reported more permissive in winter). ~75 mi each way from Ocean Beach."
+   },
+   "verify": "reported"
+  },
+  "a_idyllwild": {
+   "id": "a_idyllwild",
+   "name": "Idyllwild village & Ernie Maxwell Scenic Trail",
+   "placeId": "ernie_maxwell",
+   "category": "hiking",
+   "priority": "optional",
+   "durationMin": 150,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required (San Bernardino NF)",
+    "notes": "Village is very dog-friendly."
+   },
+   "seasonal": "Snow possible at 5,400–6,400 ft. Check Caltrans for CA-74/CA-243 chain controls.",
+   "hike": {
+    "distanceMi": 5.2,
+    "gainFt": 600,
+    "difficulty": "Easy–Moderate",
+    "timeH": 2.5,
+    "type": "Out-and-back (2.6 mi each way)",
+    "surface": "Forest path",
+    "winter": "Snow/ice possible",
+    "safety": "Cold mornings"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "USFS San Bernardino NF",
+     "url": "https://www.fs.usda.gov/sbnf",
+     "kind": "official",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "Caltrans QuickMap",
+     "url": "https://quickmap.dot.ca.gov/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_ps_downtown": {
+   "id": "a_ps_downtown",
+   "name": "Palm Canyon Drive stroll",
+   "placeId": "ps_downtown",
+   "category": "town",
+   "priority": "preferred",
+   "durationMin": 90,
+   "dog": {
+    "status": "full",
+    "notes": "Walkable from Kimpton Rowan."
+   },
+   "verify": "reported"
+  },
+  "a_ps_tram": {
+   "id": "a_ps_tram",
+   "name": "Palm Springs Aerial Tramway (dogs stay behind)",
+   "placeId": "ps_tram",
+   "category": "attraction",
+   "priority": "backup",
+   "durationMin": 180,
+   "dog": {
+    "status": "none",
+    "notes": "Pets not allowed on the tram (service animals only, reported)."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "Palm Springs Aerial Tramway",
+     "url": "https://pstramway.com/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_jt_drive": {
+   "id": "a_jt_drive",
+   "name": "Park Boulevard scenic drive (west → Keys View)",
+   "placeId": "joshua_tree",
+   "category": "scenic",
+   "priority": "must",
+   "durationMin": 120,
+   "fee": "$35 per vehicle (America the Beautiful pass accepted) — verify",
+   "dog": {
+    "status": "partial",
+    "notes": "Leashed pets allowed on roads, in campgrounds, picnic areas and within 100 ft of roads; most trails do not allow pets. Check the NPS pet-friendly trail list."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Joshua Tree — Pets",
+     "url": "https://www.nps.gov/jotr/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_jt_keys": {
+   "id": "a_jt_keys",
+   "name": "Keys View overlook",
+   "placeId": "keys_view",
+   "category": "viewpoint",
+   "priority": "preferred",
+   "durationMin": 30,
+   "dog": {
+    "status": "full",
+    "leash": "Paved overlook path near parking"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Joshua Tree — Pets",
+     "url": "https://www.nps.gov/jotr/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_jt_cholla": {
+   "id": "a_jt_cholla",
+   "name": "Cholla Cactus Garden",
+   "placeId": "cholla",
+   "category": "viewpoint",
+   "priority": "optional",
+   "durationMin": 30,
+   "dog": {
+    "status": "unverified",
+    "notes": "Cholla spines are a real hazard for dog paws and noses. Consider car-side viewing only."
+   },
+   "verify": "unverified"
+  },
+  "a_jt_mara": {
+   "id": "a_jt_mara",
+   "name": "Oasis of Mara walk",
+   "placeId": "oasis_mara",
+   "category": "hiking",
+   "priority": "preferred",
+   "durationMin": 30,
+   "dog": {
+    "status": "full",
+    "leash": "Reported as a pet-permitted trail"
+   },
+   "hike": {
+    "distanceMi": 0.5,
+    "gainFt": 0,
+    "difficulty": "Easy",
+    "timeH": 0.3,
+    "type": "Loop",
+    "surface": "Paved/packed",
+    "winter": "None",
+    "safety": "Accessible"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Joshua Tree — Pets",
+     "url": "https://www.nps.gov/jotr/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_pioneertown": {
+   "id": "a_pioneertown",
+   "name": "Pioneertown Mane Street",
+   "placeId": "pioneertown",
+   "category": "town",
+   "priority": "preferred",
+   "durationMin": 60,
+   "dog": {
+    "status": "full",
+    "notes": "Outdoor Western street; leashed dogs."
+   },
+   "verify": "reported"
+  },
+  "a_pappy": {
+   "id": "a_pappy",
+   "name": "Pappy & Harriet's dinner",
+   "placeId": "pappy",
+   "category": "restaurant",
+   "priority": "optional",
+   "durationMin": 90,
+   "hours": "Holiday-week hours: verify",
+   "dog": {
+    "status": "unverified",
+    "notes": "Patio dog policy unverified."
+   },
+   "verify": "unverified"
+  },
+  "a_mobius": {
+   "id": "a_mobius",
+   "name": "Mobius Arch Loop & Movie Road",
+   "placeId": "mobius_arch",
+   "category": "hiking",
+   "priority": "preferred",
+   "durationMin": 90,
+   "provisional": true,
+   "dog": {
+    "status": "full",
+    "leash": "BLM land; leash recommended",
+    "notes": "Natural arches framing Mt. Whitney; very dog-friendly."
+   },
+   "hike": {
+    "distanceMi": 0.6,
+    "gainFt": 50,
+    "difficulty": "Easy",
+    "timeH": 0.5,
+    "type": "Loop",
+    "surface": "Sand and granite",
+    "winter": "Cold, windy; daylight ends ~4:45 pm",
+    "safety": "Dirt Movie Road: fine for a Tesla when dry; check after rain"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "BLM — Alabama Hills",
+     "url": "https://www.blm.gov/visit/alabama-hills",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_dv_crowley": {
+   "id": "a_dv_crowley",
+   "name": "Father Crowley Vista (Rainbow Canyon)",
+   "placeId": "father_crowley",
+   "category": "viewpoint",
+   "priority": "optional",
+   "durationMin": 20,
+   "dog": {
+    "status": "full",
+    "notes": "Roadside viewpoint."
+   },
+   "verify": "reported"
+  },
+  "a_dv_dunes": {
+   "id": "a_dv_dunes",
+   "name": "Mesquite Flat Sand Dunes (edge)",
+   "placeId": "mesquite_dunes",
+   "category": "viewpoint",
+   "priority": "preferred",
+   "durationMin": 40,
+   "dog": {
+    "status": "partial",
+    "notes": "Dogs allowed only within 100 yards of roads/parking (reported). No hiking into the dunes with dogs."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Death Valley — Pets",
+     "url": "https://www.nps.gov/deva/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_dv_fc": {
+   "id": "a_dv_fc",
+   "name": "Furnace Creek Visitor Center",
+   "placeId": "death_valley",
+   "category": "national_park",
+   "priority": "preferred",
+   "durationMin": 30,
+   "fee": "$30 per vehicle (America the Beautiful pass accepted) — verify",
+   "dog": {
+    "status": "partial",
+    "notes": "No dogs inside buildings."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Death Valley",
+     "url": "https://www.nps.gov/deva/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_dv_badwater": {
+   "id": "a_dv_badwater",
+   "name": "Badwater Basin",
+   "placeId": "badwater",
+   "category": "viewpoint",
+   "priority": "must",
+   "durationMin": 45,
+   "dog": {
+    "status": "partial",
+    "notes": "Pets allowed on the boardwalk/parking area within 100 yards of the road (reported), not out on the salt flat. Salt can irritate paws."
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Death Valley — Pets",
+     "url": "https://www.nps.gov/deva/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_dv_zabriskie": {
+   "id": "a_dv_zabriskie",
+   "name": "Zabriskie Point",
+   "placeId": "zabriskie",
+   "category": "viewpoint",
+   "priority": "must",
+   "durationMin": 30,
+   "dog": {
+    "status": "full",
+    "notes": "Short paved walk to the overlook."
+   },
+   "verify": "reported"
+  },
+  "a_dv_dantes": {
+   "id": "a_dv_dantes",
+   "name": "Dante's View",
+   "placeId": "dantes_view",
+   "category": "viewpoint",
+   "priority": "optional",
+   "durationMin": 60,
+   "dog": {
+    "status": "full",
+    "notes": "Overlook at 5,475 ft; cold and windy."
+   },
+   "verify": "reported"
+  },
+  "a_rhyolite": {
+   "id": "a_rhyolite",
+   "name": "Rhyolite & Goldwell Open Air Museum",
+   "placeId": "rhyolite",
+   "category": "historic",
+   "priority": "optional",
+   "durationMin": 45,
+   "dog": {
+    "status": "full",
+    "notes": "Outdoor BLM site."
+   },
+   "verify": "reported"
+  },
+  "a_kelso_depot": {
+   "id": "a_kelso_depot",
+   "name": "Kelso Depot Visitor Center",
+   "placeId": "mojave",
+   "category": "historic",
+   "priority": "preferred",
+   "durationMin": 30,
+   "hours": "Open days/hours vary seasonally; New Year's Eve opening unverified",
+   "dog": {
+    "status": "partial",
+    "notes": "Dogs outside on leash; not inside the depot."
+   },
+   "verify": "unverified",
+   "sources": [
+    {
+     "label": "NPS Mojave — Kelso Depot",
+     "url": "https://www.nps.gov/moja/planyourvisit/kelso-depot-visitor-center.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_kelso_dunes": {
+   "id": "a_kelso_dunes",
+   "name": "Kelso Dunes hike",
+   "placeId": "kelso_dunes",
+   "category": "hiking",
+   "priority": "must",
+   "durationMin": 150,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required (reported); Mojave allows leashed pets on trails",
+    "notes": "Unpaved Kelso Dunes Rd (~3 mi, graded) to trailhead."
+   },
+   "hike": {
+    "distanceMi": 3,
+    "gainFt": 650,
+    "difficulty": "Strenuous (soft sand climb)",
+    "timeH": 2.5,
+    "type": "Out-and-back",
+    "surface": "Soft sand",
+    "winter": "Cold wind; short daylight",
+    "safety": "Unmarked route; turn around by mid-afternoon"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "NPS Mojave — Pets",
+     "url": "https://www.nps.gov/moja/planyourvisit/pets.htm",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_hole_wall": {
+   "id": "a_hole_wall",
+   "name": "Rings Loop at Hole-in-the-Wall",
+   "placeId": "hole_in_wall",
+   "category": "hiking",
+   "priority": "optional",
+   "durationMin": 75,
+   "dog": {
+    "status": "partial",
+    "notes": "The ring-climb section is not dog-friendly; do it as an out-and-back from the bottom."
+   },
+   "hike": {
+    "distanceMi": 1.5,
+    "gainFt": 200,
+    "difficulty": "Moderate",
+    "timeH": 1,
+    "type": "Loop with metal rings",
+    "surface": "Volcanic rock",
+    "winter": "None",
+    "safety": "Rings section unsuitable for dogs"
+   },
+   "verify": "reported"
+  },
+  "a_rr_drive": {
+   "id": "a_rr_drive",
+   "name": "Red Rock Scenic Drive (13 mi one-way)",
+   "placeId": "red_rock",
+   "category": "scenic",
+   "priority": "must",
+   "durationMin": 90,
+   "fee": "Per-vehicle fee (America the Beautiful pass accepted) — verify",
+   "reservation": "Timed-entry reservation is required for the Scenic Drive roughly Oct–May during daytime hours (recreation.gov). Book for Jan 1.",
+   "dog": {
+    "status": "full",
+    "leash": "Leashed pets allowed on trails (BLM, reported)"
+   },
+   "verify": "reported",
+   "sources": [
+    {
+     "label": "BLM — Red Rock Canyon NCA",
+     "url": "https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon",
+     "kind": "official",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "Recreation.gov — Red Rock timed entry",
+     "url": "https://www.recreation.gov/",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "a_rr_calico": {
+   "id": "a_rr_calico",
+   "name": "Calico Tanks Trail",
+   "placeId": "calico_tanks",
+   "category": "hiking",
+   "priority": "preferred",
+   "durationMin": 120,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required"
+   },
+   "hike": {
+    "distanceMi": 2.5,
+    "gainFt": 450,
+    "difficulty": "Moderate",
+    "timeH": 1.5,
+    "type": "Out-and-back",
+    "surface": "Sandstone, some scrambling",
+    "winter": "Shaded ice possible",
+    "safety": "Scramble sections — help dogs over ledges"
+   },
+   "verify": "reported"
+  },
+  "a_rr_moenkopi": {
+   "id": "a_rr_moenkopi",
+   "name": "Moenkopi Loop",
+   "placeId": "moenkopi",
+   "category": "hiking",
+   "priority": "backup",
+   "durationMin": 60,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required"
+   },
+   "hike": {
+    "distanceMi": 2,
+    "gainFt": 200,
+    "difficulty": "Easy",
+    "timeH": 1,
+    "type": "Loop",
+    "surface": "Rocky path",
+    "winter": "None",
+    "safety": "Easy"
+   },
+   "verify": "reported"
+  },
+  "a_ufo": {
+   "id": "a_ufo",
+   "name": "International UFO Museum",
+   "placeId": "ufo_museum",
+   "category": "attraction",
+   "priority": "optional",
+   "durationMin": 60,
+   "dog": {
+    "status": "none",
+    "notes": "Indoor museum; dogs not allowed (reported)."
+   },
+   "verify": "unverified"
+  },
+  "a_cadillac": {
+   "id": "a_cadillac",
+   "name": "Cadillac Ranch",
+   "placeId": "cadillac_ranch",
+   "category": "attraction",
+   "priority": "optional",
+   "durationMin": 30,
+   "dog": {
+    "status": "full",
+    "notes": "Open field; can be muddy."
+   },
+   "verify": "reported"
+  },
+  "a_buffalo": {
+   "id": "a_buffalo",
+   "name": "Buffalo Park loop (Flagstaff)",
+   "placeId": "buffalo_park",
+   "category": "hiking",
+   "priority": "optional",
+   "durationMin": 60,
+   "dog": {
+    "status": "full",
+    "leash": "Leash required (reported)"
+   },
+   "hike": {
+    "distanceMi": 2,
+    "gainFt": 50,
+    "difficulty": "Easy",
+    "timeH": 1,
+    "type": "Loop",
+    "surface": "Gravel",
+    "winter": "Snow likely",
+    "safety": "Cold"
+   },
+   "verify": "reported"
+  },
+  "a_julian": {
+   "id": "a_julian",
+   "name": "Julian main street & apple pie",
+   "placeId": "julian_pie",
+   "category": "town",
+   "priority": "optional",
+   "durationMin": 90,
+   "dog": {
+    "status": "partial",
+    "notes": "Sidewalks yes; inside shops vary."
+   },
+   "verify": "reported"
+  },
+  "a_bisbee": {
+   "id": "a_bisbee",
+   "name": "Bisbee old town (revisit)",
+   "placeId": "bisbee",
+   "category": "town",
+   "priority": "optional",
+   "durationMin": 120,
+   "dog": {
+    "status": "full",
+    "notes": "Previously visited."
+   },
+   "verify": "reported"
+  },
+  "a_sedona": {
+   "id": "a_sedona",
+   "name": "Sedona red rocks (revisit)",
+   "placeId": "sedona",
+   "category": "town",
+   "priority": "optional",
+   "durationMin": 180,
+   "dog": {
+    "status": "full",
+    "notes": "Previously visited. Many leashed-dog trails in Coconino NF."
+   },
+   "verify": "reported"
+  }
+ },
+ "accommodations": {
+  "oceanvilla": {
+   "id": "oceanvilla",
+   "name": "Ocean Villa Inn",
+   "placeId": "h_oceanvilla",
+   "brand": "Independent",
+   "loyalty": "None",
+   "website": "https://www.oceanvillainn.com/",
+   "phone": "",
+   "status": "preferred",
+   "cancelBy": null,
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": "$30 per pet per stay (third-party listing)",
+    "status": "unknown",
+    "currency": "USD",
+    "petPerStay": 90
+   },
+   "pets": {
+    "maxDogs": "conflict",
+    "maxDogsNote": "You previously identified up to 4 dogs with no weight limit. Current Expedia / Hotels.com / Booking listings show \"maximum 2 pets\" and $30 per pet per stay. Only some room types are pet-friendly.",
+    "perDogLb": null,
+    "combinedLb": null,
+    "unattended": "Unverified",
+    "relief": "Ocean Beach Dog Beach is a ~2-minute walk",
+    "verify": "conflict"
+   },
+   "ev": {
+    "status": "unverified",
+    "note": "No overnight charging identified yet. Ask the hotel; otherwise plan daytime Supercharging in San Diego."
+   },
+   "nearbyDog": [
+    "a_ob_dogbeach",
+    "a_sunset_cliffs"
+   ],
+   "notes": "Preferred base Dec 22–27 (5 nights). Call the hotel to confirm 3 dogs in one pet-friendly room before anything else.",
+   "sources": [
+    {
+     "label": "Ocean Villa Inn (official)",
+     "url": "https://www.oceanvillainn.com/",
+     "kind": "official",
+     "checked": "2026-11-28",
+     "note": "Pet policy not yet confirmed on official site"
+    },
+    {
+     "label": "Expedia listing",
+     "url": "https://www.expedia.com/San-Diego-Hotels-Ocean-Villa-Inn.h1047474.Hotel-Information",
+     "kind": "third-party",
+     "checked": "2026-11-28",
+     "note": "States max 2 pets, $30/pet/stay"
+    },
+    {
+     "label": "Hotels.com listing",
+     "url": "https://www.hotels.com/ho486111/ocean-villa-inn-san-diego-united-states-of-america/",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "rowan": {
+   "id": "rowan",
+   "name": "Kimpton Rowan Palm Springs",
+   "placeId": "h_rowan",
+   "brand": "Kimpton",
+   "loyalty": "IHG One Rewards",
+   "website": "https://www.rowanpalmsprings.com/",
+   "phone": "",
+   "status": "preferred",
+   "cancelBy": null,
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": "Reported ~$49 + tax per night incl. valet (third-party); conflicting info on parking",
+    "pet": "$0 (Kimpton policy)",
+    "status": "unknown",
+    "currency": "USD",
+    "petPerStay": 0
+   },
+   "pets": {
+    "maxDogs": "no-limit",
+    "maxDogsNote": "Kimpton policy: pets of any size, weight or breed, no extra charge. Confirm 3 dogs at property level.",
+    "perDogLb": "none",
+    "combinedLb": "none",
+    "unattended": "Unverified",
+    "relief": "Ask hotel",
+    "verify": "checked"
+   },
+   "ev": {
+    "status": "onsite",
+    "type": "Tesla Destination Charging (Level 2)",
+    "note": "Listed as an official Tesla Destination Charging location; IHG lists EV chargers. Valet may control access — confirm overnight plug-in.",
+    "verify": "checked"
+   },
+   "nearbyDog": [
+    "a_ps_downtown"
+   ],
+   "notes": "Preferred base Dec 27–29 (2 nights).",
+   "sources": [
+    {
+     "label": "Kimpton Rowan (official)",
+     "url": "https://www.kimptonhotels.com/hotels/us/en/rowan-palm-springs-hotel-ca/pspnp/hoteldetail",
+     "kind": "official",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "IHG amenities page",
+     "url": "https://www.ihg.com/kimptonhotels/hotels/us/en/rowan-palm-springs-hotel-ca/pspnp/hoteldetail/amenities",
+     "kind": "official",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "Booking.com listing (resort fee)",
+     "url": "https://booking.com/hotel/us/kimpton-rowan-palm-springs.tl.html",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "hiex_roswell": {
+   "id": "hiex_roswell",
+   "name": "Holiday Inn Express & Suites Roswell",
+   "placeId": "h_hiex_roswell",
+   "brand": "Holiday Inn Express",
+   "loyalty": "IHG One Rewards",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/roswell/rowmh/hoteldetail",
+   "phone": "",
+   "status": "candidate",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": "$25 per stay (IHG page) — third-party says $25/night",
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": 3,
+    "perDogLb": "none",
+    "combinedLb": "none",
+    "maxDogsNote": "IHG amenities page: up to 3 pets, no weight limit per pet, $25 per stay. A third-party listing differs on the fee.",
+    "unattended": "Unverified",
+    "relief": "Unverified",
+    "verify": "checked"
+   },
+   "ev": {
+    "status": "nearby",
+    "note": "Roswell Supercharger (2110 N Main St) reported; status unclear — verify it is open."
+   },
+   "notes": "Best Day 1 lead so far. Exact address not yet captured.",
+   "sources": [
+    {
+     "label": "IHG — HIEX Roswell amenities",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/roswell/rowmh/hoteldetail/amenities",
+     "kind": "official",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "HotelPlanner (fee differs)",
+     "url": "https://www.hotelplanner.com/Hotels/4698-Pet-Friendly-Hotels-in-Roswell-NM",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "studio6_willcox": {
+   "id": "studio6_willcox",
+   "name": "Studio 6 Suites Willcox",
+   "placeId": "h_studio6_willcox",
+   "brand": "Studio 6",
+   "loyalty": "None",
+   "website": "",
+   "phone": "",
+   "status": "pet-verify",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": "$0 reported",
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": null,
+    "perDogLb": "none",
+    "combinedLb": null,
+    "maxDogsNote": "BringFido: dogs of any size accepted at no extra charge; number of dogs not stated.",
+    "unattended": "Unverified",
+    "verify": "reported"
+   },
+   "ev": {
+    "status": "unverified",
+    "note": "Willcox V2 Supercharger reported in town."
+   },
+   "sources": [
+    {
+     "label": "BringFido — Willcox",
+     "url": "https://www.bringfido.com/lodging/city/willcox_az_us/",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "redroof_gilabend": {
+   "id": "redroof_gilabend",
+   "name": "Red Roof Inn Gila Bend",
+   "placeId": "h_redroof_gilabend",
+   "brand": "Red Roof",
+   "loyalty": "RediRewards",
+   "website": "https://www.redroof.com/property/az/gila-bend/rri1581",
+   "phone": "",
+   "status": "pet-verify",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": "First pet free; additional pets charged",
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": null,
+    "perDogLb": 80,
+    "combinedLb": null,
+    "maxDogsNote": "Official page: one well-behaved pet stays free; additional pets charged; pets may not exceed 80 lb. Maximum count not stated — call.",
+    "unattended": "Unverified",
+    "verify": "checked"
+   },
+   "ev": {
+    "status": "nearby",
+    "note": "Gila Bend Supercharger at Carl's Jr., 826 W Pima St (16 stalls) is ~1 mi away."
+   },
+   "sources": [
+    {
+     "label": "Red Roof — Gila Bend",
+     "url": "https://www.redroof.com/property/az/gila-bend/rri1581",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "gilabend_lodge": {
+   "id": "gilabend_lodge",
+   "name": "Gila Bend Lodge",
+   "placeId": "h_gilabend_lodge",
+   "brand": "Independent",
+   "loyalty": "None",
+   "website": "",
+   "phone": "",
+   "status": "pet-verify",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": "$15 per pet per night (third-party)",
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": null,
+    "perDogLb": null,
+    "combinedLb": null,
+    "maxDogsNote": "Expedia: dogs allowed, $15/pet/night; count and weight not stated.",
+    "unattended": "Unverified",
+    "verify": "reported"
+   },
+   "ev": {
+    "status": "nearby",
+    "note": "Gila Bend Supercharger in town."
+   },
+   "sources": [
+    {
+     "label": "Expedia — Gila Bend Lodge",
+     "url": "https://www.expedia.com/Gila-Bend-Hotels-Gila-Bend-Lodge.h38908724.Hotel-Information",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "home2_yuma": {
+   "id": "home2_yuma",
+   "name": "Home2 Suites by Hilton Yuma Pivot Point",
+   "placeId": "h_home2_yuma",
+   "brand": "Home2 Suites",
+   "loyalty": "Hilton Honors",
+   "website": "",
+   "phone": "",
+   "status": "pet-verify",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": null,
+    "perDogLb": null,
+    "combinedLb": null,
+    "maxDogsNote": "Pet policy not yet researched. Many Hilton brands cap at 2 pets — likely to fail; call before relying on it.",
+    "unattended": "Unverified",
+    "verify": "unverified"
+   },
+   "ev": {
+    "status": "onsite",
+    "type": "Tesla Supercharger on property (8 stalls, up to 120 kW)",
+    "note": "Tesla lists a Supercharger at 310 N Madison Ave (this hotel). Supercharger, not a dedicated overnight port.",
+    "verify": "checked"
+   },
+   "notes": "Only relevant if Day 3 stretches to Yuma.",
+   "sources": [
+    {
+     "label": "Tesla — Yuma Supercharger",
+     "url": "https://www.tesla.com/en_HK/findus/location/supercharger/yumasupercharger",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "dowvilla": {
+   "id": "dowvilla",
+   "name": "Dow Villa Motel",
+   "placeId": "h_dowvilla",
+   "brand": "Independent",
+   "loyalty": "None",
+   "website": "",
+   "phone": "",
+   "status": "pet-verify",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": null,
+    "perDogLb": null,
+    "combinedLb": null,
+    "maxDogsNote": "Conflicting: AAA / Virtual Tourist list it as pet-friendly (9 pet rooms reported); Expedia says no pets.",
+    "unattended": "Unverified",
+    "verify": "conflict"
+   },
+   "ev": {
+    "status": "nearby",
+    "note": "Lone Pine Supercharger, 701 S Main St (16–21 stalls), ~0.4 mi."
+   },
+   "sources": [
+    {
+     "label": "AAA — Dow Villa",
+     "url": "https://ww1.aaa.com/tripcanvas/hotel/dow-villa-motel-AA134440",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "Expedia — Dow Villa",
+     "url": "https://www.expedia.com/Lone-Pine-Hotels-Dow-Villa-Motel.h12735192.Hotel-Information",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "stagecoach": {
+   "id": "stagecoach",
+   "name": "Stagecoach Hotel & Casino",
+   "placeId": "h_stagecoach",
+   "brand": "Independent",
+   "loyalty": "None",
+   "website": "",
+   "phone": "",
+   "status": "pet-verify",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": null,
+    "perDogLb": null,
+    "combinedLb": null,
+    "maxDogsNote": "AAA lists it as pet-friendly; dog count/weight not stated.",
+    "unattended": "Unverified",
+    "verify": "reported"
+   },
+   "ev": {
+    "status": "onsite",
+    "type": "Tesla Supercharger on site (8 stalls, 24/7)",
+    "note": "Tesla lists the Beatty Supercharger at this address.",
+    "verify": "checked"
+   },
+   "notes": "Strongest Day 12 charging option. Casino property — ask for a quiet room.",
+   "sources": [
+    {
+     "label": "AAA — Stagecoach Hotel",
+     "url": "https://www.aaa.com/travelinfo/nv/beatty/hotels/stagecoach-hotel-casino-44149.html",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    },
+    {
+     "label": "Tesla — Beatty Supercharger",
+     "url": "https://tesla.com/findus/location/supercharger/beattysupercharger",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "hiex_amarillo": {
+   "id": "hiex_amarillo",
+   "name": "Holiday Inn Express Amarillo (IHG code AMARL)",
+   "placeId": "h_hiex_amarillo",
+   "brand": "Holiday Inn Express",
+   "loyalty": "IHG One Rewards",
+   "website": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/amarillo/amarl/hoteldetail/amenities",
+   "phone": "",
+   "status": "pet-verify",
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": "$40 per night (IHG page)",
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "pets": {
+    "maxDogs": null,
+    "perDogLb": "none",
+    "combinedLb": null,
+    "maxDogsNote": "IHG page: no weight limit per pet, $40/night, dogs only. Maximum number of pets not shown — call.",
+    "unattended": "Unverified",
+    "verify": "checked"
+   },
+   "ev": {
+    "status": "nearby",
+    "note": "Amarillo Superchargers on I-40 East (Buc-ee's, 20 stalls) reported."
+   },
+   "sources": [
+    {
+     "label": "IHG — Amarillo HIEX",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/gb/en/amarillo/amarl/hoteldetail/amenities",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_towneplace_roswell": {
+   "id": "x_towneplace_roswell",
+   "name": "TownePlace Suites Roswell",
+   "placeId": null,
+   "town": "Roswell",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Max 2 pets, 50 lb each",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "TownePlace Suites Roswell",
+     "url": "https://www.marriott.com/ROWTS",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_candlewood_roswell": {
+   "id": "x_candlewood_roswell",
+   "name": "Candlewood Suites Roswell",
+   "placeId": null,
+   "town": "Roswell",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Max 2 pets",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "Candlewood Suites Roswell",
+     "url": "https://www.ihg.com/candlewood/hotels/us/en/roswell/rswcw/hoteldetail/amenities",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_hiex_willcox": {
+   "id": "x_hiex_willcox",
+   "name": "Holiday Inn Express & Suites Willcox",
+   "placeId": null,
+   "town": "Willcox",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Official IHG page: max 2 pets, 40 lb each (BringFido says 3 — official page wins)",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "Holiday Inn Express & Suites Willcox",
+     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/willcox/wilaz/hoteldetail",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_bw_spaceage": {
+   "id": "x_bw_spaceage",
+   "name": "Best Western Space Age Lodge",
+   "placeId": null,
+   "town": "Gila Bend",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Max 2 dogs, 80 lb each",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "Best Western Space Age Lodge",
+     "url": "https://www.bestwestern.com/spaceagelodge",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_little_america": {
+   "id": "x_little_america",
+   "name": "Little America Hotel Flagstaff",
+   "placeId": null,
+   "town": "Flagstaff",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Pets not accepted (third-party listing)",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "Little America Hotel Flagstaff",
+     "url": "https://www.tripster.com/detail/little-america-hotel-flagstaff",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_hyatt_amarillo": {
+   "id": "x_hyatt_amarillo",
+   "name": "Hyatt Place Amarillo – West",
+   "placeId": null,
+   "town": "Amarillo",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Max 2 pets, 50 lb each, 75 lb combined",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "Hyatt Place Amarillo – West",
+     "url": "https://www.hyatt.com/hyatt-place/en-US/amaza-hyatt-place-amarillo-west/policies",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_courtyard_amarillo": {
+   "id": "x_courtyard_amarillo",
+   "name": "Courtyard Amarillo West/Medical Center",
+   "placeId": null,
+   "town": "Amarillo",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Max 2 pets",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "Courtyard Amarillo West/Medical Center",
+     "url": "https://www.marriott.com/AMACY",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_shs_henderson": {
+   "id": "x_shs_henderson",
+   "name": "SpringHill Suites Las Vegas Henderson",
+   "placeId": null,
+   "town": "Henderson",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Max 2 pets, 50 lb each",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "SpringHill Suites Las Vegas Henderson",
+     "url": "https://www.marriott.com/LASHD",
+     "kind": "official",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  "x_virgin_lv": {
+   "id": "x_virgin_lv",
+   "name": "Virgin Hotels Las Vegas",
+   "placeId": null,
+   "town": "Las Vegas",
+   "brand": "",
+   "loyalty": "",
+   "status": "screened-out",
+   "screenReason": "Max 2 dogs",
+   "pets": {
+    "verify": "checked",
+    "maxDogs": 2
+   },
+   "ev": {
+    "status": "unverified"
+   },
+   "costs": {
+    "rate": null,
+    "taxes": null,
+    "parking": null,
+    "resort": null,
+    "pet": null,
+    "status": "unknown",
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "label": "Virgin Hotels Las Vegas",
+     "url": "https://www.timeout.com/las-vegas/hotels/best-las-vegas-pet-friendly-hotels",
+     "kind": "third-party",
+     "checked": "2026-11-28"
+    }
+   ]
+  }
+ },
+ "chargers": {
+  "sc_alamogordo": {
+   "id": "sc_alamogordo",
+   "name": "Alamogordo Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.8995,
+   "lng": -105.9603,
+   "coord": "approx",
+   "address": "675 E 10th St, Alamogordo, NM",
+   "stalls": 8,
+   "kw": 325,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/27147",
+    "kind": "official",
+    "checked": "2026-11-28"
+   },
+   "note": "Third-party tracker reports intermittent outages in 2026."
+  },
+  "sc_roswell": {
+   "id": "sc_roswell",
+   "name": "Roswell Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 33.418,
+   "lng": -104.523,
+   "coord": "approx",
+   "address": "2110 N Main St, Roswell, NM",
+   "stalls": 8,
+   "kw": null,
+   "hours": "",
+   "status": "unconfirmed",
+   "verify": "conflict",
+   "source": {
+    "label": "ChargeHub",
+    "url": "https://chargehub.com/fr/bornes-de-recharge/etats-unis/nouveau-mexique/roswell/roswell-nm-supercharger/recharge-vehicule-electrique?locId=170324",
+    "kind": "third-party",
+    "checked": "2026-11-28",
+    "note": "Listed as under construction"
+   },
+   "note": "Confirm it is open in the Tesla app before relying on it for Day 1."
+  },
+  "sc_lascruces": {
+   "id": "sc_lascruces",
+   "name": "Las Cruces Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.31,
+   "lng": -106.805,
+   "coord": "approx",
+   "address": "2702 W Amador Ave, Las Cruces, NM",
+   "stalls": 15,
+   "kw": 250,
+   "hours": "",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/19232",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_deming": {
+   "id": "sc_deming",
+   "name": "Deming Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.2687,
+   "lng": -107.7586,
+   "coord": "approx",
+   "address": "1695 US-180, Deming, NM",
+   "stalls": 8,
+   "kw": 150,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/demingnmsupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_lordsburg": {
+   "id": "sc_lordsburg",
+   "name": "Lordsburg Supercharger (Circle K)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.3504,
+   "lng": -108.7087,
+   "coord": "approx",
+   "address": "1316 Main St, Lordsburg, NM",
+   "stalls": 12,
+   "kw": 325,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "CleanTechnica (cites Tesla listing)",
+    "url": "https://cleantechnica.com/2024/12/23/the-back-road-from-el-paso-to-phoenix-is-better-than-i-10-for-evs/",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_willcox": {
+   "id": "sc_willcox",
+   "name": "Willcox Supercharger (V2)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.2529,
+   "lng": -109.832,
+   "coord": "approx",
+   "address": "Willcox, AZ (address TBD)",
+   "stalls": null,
+   "kw": null,
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "CleanTechnica",
+    "url": "https://cleantechnica.com/2024/12/23/the-back-road-from-el-paso-to-phoenix-is-better-than-i-10-for-evs/",
+    "kind": "third-party",
+    "checked": "2026-11-28",
+    "note": "V2 site; Tesla vehicles only"
+   }
+  },
+  "sc_benson": {
+   "id": "sc_benson",
+   "name": "Benson Supercharger (unconfirmed)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 31.9679,
+   "lng": -110.2943,
+   "coord": "approx",
+   "address": "Benson, AZ",
+   "status": "unconfirmed",
+   "verify": "unverified",
+   "source": {
+    "label": "Tesla Motors Club thread",
+    "url": "https://teslamotorsclub.com/tmc/threads/supercharger-benson-az.40407/latest",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_tucson": {
+   "id": "sc_tucson",
+   "name": "Tucson area Superchargers (multiple)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.2226,
+   "lng": -110.9747,
+   "coord": "approx",
+   "address": "Tucson metro",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Not individually verified in this build"
+   }
+  },
+  "sc_casagrande": {
+   "id": "sc_casagrande",
+   "name": "Casa Grande Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.8795,
+   "lng": -111.7574,
+   "coord": "approx",
+   "address": "Casa Grande, AZ",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Not individually verified in this build"
+   }
+  },
+  "sc_gilabend": {
+   "id": "sc_gilabend",
+   "name": "Gila Bend Supercharger (Carl's Jr.)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.947,
+   "lng": -112.723,
+   "coord": "approx",
+   "address": "826 W Pima St, Gila Bend, AZ",
+   "stalls": 16,
+   "kw": 250,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/gilabendsupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_dateland": {
+   "id": "sc_dateland",
+   "name": "Dateland Supercharger (Travel Center)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.7989,
+   "lng": -113.5419,
+   "coord": "approx",
+   "address": "Dateland Travel Center, Ave 64 E, Dateland, AZ",
+   "stalls": 40,
+   "kw": 250,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/26790",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_yuma_fortuna": {
+   "id": "sc_yuma_fortuna",
+   "name": "Yuma Supercharger — S Fortuna Rd (Circle K)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.657,
+   "lng": -114.411,
+   "coord": "approx",
+   "address": "11235 S Fortuna Rd, Yuma, AZ",
+   "stalls": 16,
+   "kw": 250,
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/YumaAZQ322",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_yuma_home2": {
+   "id": "sc_yuma_home2",
+   "name": "Yuma Supercharger — Home2 Suites",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.7266,
+   "lng": -114.6236,
+   "coord": "approx",
+   "address": "310 N Madison Ave, Yuma, AZ",
+   "stalls": 8,
+   "kw": 120,
+   "status": "open",
+   "verify": "checked",
+   "hotelId": "home2_yuma",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/yumasupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_elcentro": {
+   "id": "sc_elcentro",
+   "name": "El Centro Supercharger — Imperial Valley Mall",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.7736,
+   "lng": -115.563,
+   "coord": "approx",
+   "address": "Imperial Valley Mall, S Dogwood Rd, El Centro, CA",
+   "stalls": 24,
+   "kw": 325,
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/elcentrosupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_sandiego": {
+   "id": "sc_sandiego",
+   "name": "San Diego metro Superchargers (multiple)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.77,
+   "lng": -117.17,
+   "coord": "approx",
+   "address": "San Diego — check Point Loma / Mission Valley sites in the Tesla app",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Not individually verified in this build"
+   }
+  },
+  "sc_cabazon": {
+   "id": "sc_cabazon",
+   "name": "Cabazon Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 33.922,
+   "lng": -116.77,
+   "coord": "approx",
+   "address": "Cabazon, CA (I-10)",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Not individually verified in this build"
+   }
+  },
+  "sc_yuccavalley": {
+   "id": "sc_yuccavalley",
+   "name": "Yucca Valley Supercharger (Desert Hills Plaza)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 34.12,
+   "lng": -116.43,
+   "coord": "approx",
+   "address": "Twentynine Palms Hwy, Yucca Valley, CA",
+   "stalls": 16,
+   "kw": 250,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/YuccaValleyCASupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_29palms": {
+   "id": "sc_29palms",
+   "name": "Twentynine Palms Supercharger (Tortoise Rock Casino)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 34.135,
+   "lng": -116.07,
+   "coord": "approx",
+   "address": "Baseline Rd, Twentynine Palms, CA",
+   "stalls": 8,
+   "kw": 150,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/twentyninepalmssupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_barstow": {
+   "id": "sc_barstow",
+   "name": "Barstow Superchargers",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 34.8958,
+   "lng": -117.0173,
+   "coord": "approx",
+   "address": "Barstow, CA",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Not individually verified in this build"
+   }
+  },
+  "sc_lonepine": {
+   "id": "sc_lonepine",
+   "name": "Lone Pine Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 36.599,
+   "lng": -118.06,
+   "coord": "approx",
+   "address": "701 S Main St, Lone Pine, CA 93545",
+   "stalls": 16,
+   "kw": null,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "conflict",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/lonepinecasupercharger",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Regional pages list 16 or 21 stalls"
+   }
+  },
+  "sc_beatty": {
+   "id": "sc_beatty",
+   "name": "Beatty Supercharger (Stagecoach Hotel)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 36.903,
+   "lng": -116.75,
+   "coord": "approx",
+   "address": "900 E US-95, Beatty, NV",
+   "stalls": 8,
+   "kw": null,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "hotelId": "stagecoach",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/beattysupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_pahrump": {
+   "id": "sc_pahrump",
+   "name": "Pahrump Supercharger (Burger King)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 36.205,
+   "lng": -115.99,
+   "coord": "approx",
+   "address": "667 NV-160, Pahrump, NV",
+   "stalls": 8,
+   "kw": 250,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/33591",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_baker": {
+   "id": "sc_baker",
+   "name": "Baker Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 35.265,
+   "lng": -116.073,
+   "coord": "approx",
+   "address": "71808 Baker Blvd, Baker, CA",
+   "stalls": 96,
+   "kw": 250,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "conflict",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/bakercasupercharger",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "MapQuest lists \"permanently closed\" — Tesla page shows open"
+   }
+  },
+  "sc_lasvegas": {
+   "id": "sc_lasvegas",
+   "name": "Las Vegas metro Superchargers (multiple)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 36.145,
+   "lng": -115.2,
+   "coord": "approx",
+   "address": "Las Vegas / Summerlin / Henderson",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Not individually verified in this build"
+   }
+  },
+  "sc_kingman": {
+   "id": "sc_kingman",
+   "name": "Kingman Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 35.1894,
+   "lng": -114.053,
+   "coord": "approx",
+   "address": "Kingman, AZ",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40561507",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_flagstaff": {
+   "id": "sc_flagstaff",
+   "name": "Flagstaff Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 35.1983,
+   "lng": -111.6513,
+   "coord": "approx",
+   "address": "Flagstaff, AZ",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40561507",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_holbrook": {
+   "id": "sc_holbrook",
+   "name": "Holbrook Supercharger (Burger King)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 34.9022,
+   "lng": -110.1582,
+   "coord": "approx",
+   "address": "Navajo Blvd, Holbrook, AZ",
+   "stalls": 12,
+   "kw": 250,
+   "hours": "24/7",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/holbrooksupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_gallup": {
+   "id": "sc_gallup",
+   "name": "Gallup Supercharger (Best Western)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 35.517,
+   "lng": -108.7,
+   "coord": "approx",
+   "address": "Twin Buttes Rd, Gallup, NM",
+   "stalls": 8,
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/gallupsupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_albuquerque": {
+   "id": "sc_albuquerque",
+   "name": "Albuquerque Superchargers (multiple)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 35.0844,
+   "lng": -106.6504,
+   "coord": "approx",
+   "address": "Albuquerque metro",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Not individually verified in this build"
+   }
+  },
+  "sc_santarosa": {
+   "id": "sc_santarosa",
+   "name": "Santa Rosa NM Supercharger",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 34.9387,
+   "lng": -104.6825,
+   "coord": "approx",
+   "address": "Santa Rosa, NM",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/en_HK/findus/location/supercharger/santarosanmsupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_tucumcari": {
+   "id": "sc_tucumcari",
+   "name": "Tucumcari Supercharger (unconfirmed)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 35.1717,
+   "lng": -103.725,
+   "coord": "approx",
+   "address": "Tucumcari, NM",
+   "status": "unconfirmed",
+   "verify": "unverified",
+   "source": {
+    "label": "Tesla Motors Club",
+    "url": "https://teslamotorsclub.com/tmc/threads/tesla-nerfs-i-40.236981",
+    "kind": "third-party",
+    "checked": "2026-11-28",
+    "note": "\"Pre-permit\" on an old Coming Soon map"
+   }
+  },
+  "sc_amarillo_bucees": {
+   "id": "sc_amarillo_bucees",
+   "name": "Amarillo Supercharger (Buc-ee's)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 35.195,
+   "lng": -101.72,
+   "coord": "approx",
+   "address": "9900 I-40 E, Amarillo, TX",
+   "stalls": 20,
+   "kw": 325,
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us",
+    "url": "https://www.tesla.com/findus/location/supercharger/AmarilloTXSupercharger",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_quanah": {
+   "id": "sc_quanah",
+   "name": "Quanah Supercharger (V3)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 34.2979,
+   "lng": -99.7401,
+   "coord": "approx",
+   "address": "Quanah, TX (US-287)",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "F150 Lightning forum trip report",
+    "url": "https://www.f150lightningforum.com/forum/threads/2-500-mile-trip-report-in-a-lariat-er-texas-to-colorado.16464/page-2",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  },
+  "sc_dallas": {
+   "id": "sc_dallas",
+   "name": "Dallas metro Superchargers (multiple)",
+   "kind": "supercharger",
+   "network": "Tesla",
+   "lat": 32.7767,
+   "lng": -96.797,
+   "coord": "approx",
+   "address": "Dallas metro",
+   "status": "open",
+   "verify": "checked",
+   "source": {
+    "label": "Tesla Find Us — Dallas Mountain Creek Pkwy",
+    "url": "https://www.tesla.com/de_AT/findus/location/supercharger/19035",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "dc_ruidoso": {
+   "id": "dc_ruidoso",
+   "name": "Francis Energy — behind Hotel Ruidoso",
+   "kind": "dcfc",
+   "network": "Francis Energy",
+   "lat": 33.3317,
+   "lng": -105.6731,
+   "coord": "approx",
+   "address": "Ruidoso, NM",
+   "connector": "CCS1 — Tesla needs a CCS adapter and a CCS-enabled vehicle",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Cybertruck Owners Club thread",
+    "url": "https://www.cybertruckownersclub.com/forum/threads/fort-worth-to-ruidosa-nm-trip-lesson-learned-from-fried-ccs-charger-adapter.46313/post-30639838",
+    "kind": "third-party",
+    "checked": "2026-11-28",
+    "note": "Forum report of adapter trouble at this site"
+   }
+  },
+  "dc_roswell_cp": {
+   "id": "dc_roswell_cp",
+   "name": "ChargePoint DC fast — Roswell",
+   "kind": "dcfc",
+   "network": "ChargePoint",
+   "lat": 33.3943,
+   "lng": -104.523,
+   "coord": "approx",
+   "address": "Roswell, NM (site TBD)",
+   "connector": "CCS1 — adapter required",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "CleanTechnica",
+    "url": "https://cleantechnica.com/?p=309550",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  },
+  "dest_rowan": {
+   "id": "dest_rowan",
+   "name": "Kimpton Rowan — Tesla Destination Charging",
+   "kind": "destination",
+   "network": "Tesla Destination",
+   "lat": 33.8228,
+   "lng": -116.5469,
+   "coord": "approx",
+   "address": "100 W Tahquitz Canyon Way, Palm Springs",
+   "connector": "Tesla (NACS) Level 2",
+   "access": "Hotel guests (valet)",
+   "overnight": true,
+   "status": "open",
+   "verify": "checked",
+   "hotelId": "rowan",
+   "source": {
+    "label": "IHG amenities (EV chargers)",
+    "url": "https://ihg.com/kimptonhotels/hotels/us/en/rowan-palm-springs-hotel-ca/pspnp/hoteldetail/amenities",
+    "kind": "official",
+    "checked": "2026-11-28"
+   }
+  },
+  "dest_autocamp_jt": {
+   "id": "dest_autocamp_jt",
+   "name": "AutoCamp Joshua Tree — Tesla Destination",
+   "kind": "destination",
+   "network": "Tesla Destination",
+   "lat": 34.13,
+   "lng": -116.3,
+   "coord": "approx",
+   "address": "Verbena Rd, Joshua Tree, CA",
+   "connector": "Tesla Level 2",
+   "access": "Likely guests only",
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Cardog charging directory",
+    "url": "https://cardog.app/tools/charging/us/twentynine-palms-ca",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  },
+  "dest_oasis_dv": {
+   "id": "dest_oasis_dv",
+   "name": "The Oasis at Death Valley — destination chargers (unverified)",
+   "kind": "destination",
+   "network": "Tesla Destination",
+   "lat": 36.456,
+   "lng": -116.866,
+   "coord": "approx",
+   "address": "Furnace Creek, CA",
+   "connector": "Unverified",
+   "access": "Guests / possibly public",
+   "status": "unconfirmed",
+   "verify": "unverified",
+   "source": {
+    "label": "The Oasis at Death Valley",
+    "url": "https://www.oasisatdeathvalley.com/",
+    "kind": "official",
+    "checked": "2026-11-28",
+    "note": "Charger availability not confirmed"
+   }
+  },
+  "l2_yucca": {
+   "id": "l2_yucca",
+   "name": "Yucca Valley public Level 2 (J1772)",
+   "kind": "l2",
+   "network": "Various",
+   "lat": 34.1142,
+   "lng": -116.432,
+   "coord": "approx",
+   "address": "Yucca Valley public sites",
+   "connector": "J1772 — Tesla J1772 adapter",
+   "kw": 3.7,
+   "status": "open",
+   "verify": "reported",
+   "source": {
+    "label": "Cardog charging directory",
+    "url": "https://cardog.app/tools/charging/us/twentynine-palms-ca",
+    "kind": "third-party",
+    "checked": "2026-11-28"
+   }
+  }
+ },
+ "days": {
+  "d1": {
+   "id": "d1",
+   "n": 1,
+   "date": "2026-12-19",
+   "title": "West across Texas into New Mexico",
+   "startPlaceId": "dallas",
+   "endPlaceId": "roswell",
+   "altOvernightIds": [
+    "capitan"
+   ],
+   "accommodationId": "hiex_roswell",
+   "candidateHotelIds": [
+    "hiex_roswell"
+   ],
+   "departTime": "06:00",
+   "stops": [
+    {
+     "id": "s1a",
+     "activityId": "a_ufo",
+     "priority": "optional"
+    }
+   ],
+   "notes": "Longest unknown of the trip for charging: no Supercharger confirmed on US-380 between DFW and Roswell. Let the Tesla route plan the stops (it may choose I-20 or US-287 corridors instead). Gain an hour crossing into Mountain Time."
+  },
+  "d2": {
+   "id": "d2",
+   "n": 2,
+   "date": "2026-12-20",
+   "title": "Smokey Bear and White Sands",
+   "endPlaceId": "willcox",
+   "altOvernightIds": [
+    "lordsburg",
+    "deming"
+   ],
+   "accommodationId": null,
+   "candidateHotelIds": [
+    "studio6_willcox"
+   ],
+   "departTime": "07:30",
+   "stops": [
+    {
+     "id": "s2a",
+     "activityId": "a_smokey"
+    },
+    {
+     "id": "s2b",
+     "activityId": "a_whsa_drive"
+    },
+    {
+     "id": "s2c",
+     "activityId": "a_whsa_boardwalk"
+    },
+    {
+     "id": "s2d",
+     "activityId": "a_whsa_alkali",
+     "priority": "optional"
+    }
+   ],
+   "notes": "Willcox is a target, not a requirement. Sunset at White Sands is ~5:00 pm; the I-10 drive west after White Sands will be in the dark. Lordsburg or Deming shorten the night drive."
+  },
+  "d3": {
+   "id": "d3",
+   "n": 3,
+   "date": "2026-12-21",
+   "title": "Chiricahua, then west on I-10 / I-8",
+   "endPlaceId": "gila_bend",
+   "altOvernightIds": [
+    "yuma",
+    "casa_grande",
+    "tucson"
+   ],
+   "accommodationId": null,
+   "candidateHotelIds": [
+    "redroof_gilabend",
+    "gilabend_lodge",
+    "home2_yuma"
+   ],
+   "departTime": "07:30",
+   "stops": [
+    {
+     "id": "s3a",
+     "activityId": "a_chir_drive"
+    },
+    {
+     "id": "s3b",
+     "activityId": "a_chir_faraway"
+    },
+    {
+     "id": "s3c",
+     "activityId": "a_fobo",
+     "priority": "optional"
+    }
+   ],
+   "notes": "Winter solstice — shortest day of the year. Prioritize Chiricahua, then drive as far west as reasonable."
+  },
+  "d4": {
+   "id": "d4",
+   "n": 4,
+   "date": "2026-12-22",
+   "title": "Imperial Sand Dunes to the Pacific",
+   "endPlaceId": "h_oceanvilla",
+   "altOvernightIds": [],
+   "accommodationId": "oceanvilla",
+   "departTime": "07:30",
+   "stops": [
+    {
+     "id": "s4a",
+     "activityId": "a_isd"
+    },
+    {
+     "id": "s4b",
+     "activityId": "a_isd_i8",
+     "priority": "backup"
+    }
+   ],
+   "notes": "Gain an hour entering Pacific Time. Julian is no longer a required stop."
+  },
+  "d5": {
+   "id": "d5",
+   "n": 5,
+   "date": "2026-12-23",
+   "title": "Flexible coastal day",
+   "endPlaceId": "h_oceanvilla",
+   "accommodationId": "oceanvilla",
+   "flexible": true,
+   "departTime": "08:30",
+   "stops": [
+    {
+     "id": "s5a",
+     "activityId": "a_ob_dogbeach"
+    },
+    {
+     "id": "s5b",
+     "activityId": "a_lajolla",
+     "priority": "optional"
+    },
+    {
+     "id": "s5c",
+     "activityId": "a_sunset_cliffs"
+    }
+   ],
+   "notes": "This day could be reallocated to Palm Springs, Death Valley, Mojave or the return drive."
+  },
+  "d6": {
+   "id": "d6",
+   "n": 6,
+   "date": "2026-12-24",
+   "title": "Christmas Eve in Coronado",
+   "holiday": "Christmas Eve",
+   "endPlaceId": "h_oceanvilla",
+   "accommodationId": "oceanvilla",
+   "departTime": "09:00",
+   "stops": [
+    {
+     "id": "s6a",
+     "activityId": "a_coronado_dogbeach"
+    },
+    {
+     "id": "s6b",
+     "activityId": "a_coronado_town"
+    },
+    {
+     "id": "s6c",
+     "activityId": "a_hotel_del"
+    },
+    {
+     "id": "s6d",
+     "activityId": "a_xmas_eve_dinner"
+    }
+   ],
+   "notes": "Expect holiday crowds and limited parking on Orange Ave."
+  },
+  "d7": {
+   "id": "d7",
+   "n": 7,
+   "date": "2026-12-25",
+   "title": "Christmas by the ocean",
+   "holiday": "Christmas Day",
+   "endPlaceId": "h_oceanvilla",
+   "accommodationId": "oceanvilla",
+   "departTime": "09:00",
+   "stops": [
+    {
+     "id": "s7a",
+     "activityId": "a_ob_dogbeach"
+    },
+    {
+     "id": "s7b",
+     "activityId": "a_sunset_cliffs"
+    },
+    {
+     "id": "s7c",
+     "activityId": "a_xmas_meal"
+    }
+   ],
+   "notes": "Many restaurants and shops close Dec 25. Confirm the Christmas meal plan in advance."
+  },
+  "d8": {
+   "id": "d8",
+   "n": 8,
+   "date": "2026-12-26",
+   "title": "North County coast",
+   "endPlaceId": "h_oceanvilla",
+   "accommodationId": "oceanvilla",
+   "departTime": "08:30",
+   "stops": [
+    {
+     "id": "s8a",
+     "activityId": "a_del_mar"
+    },
+    {
+     "id": "s8b",
+     "activityId": "a_encinitas"
+    },
+    {
+     "id": "s8c",
+     "activityId": "a_laguna",
+     "priority": "optional"
+    }
+   ],
+   "notes": "Laguna Beach adds ~2.5 hours of round-trip driving."
+  },
+  "d9": {
+   "id": "d9",
+   "n": 9,
+   "date": "2026-12-27",
+   "title": "Coast to desert: Palm Springs",
+   "endPlaceId": "h_rowan",
+   "accommodationId": "rowan",
+   "departTime": "09:00",
+   "stops": [
+    {
+     "id": "s9a",
+     "activityId": "a_idyllwild",
+     "priority": "optional"
+    },
+    {
+     "id": "s9b",
+     "activityId": "a_ps_downtown"
+    }
+   ],
+   "notes": "Idyllwild only if roads are clear of snow and chains are not required."
+  },
+  "d10": {
+   "id": "d10",
+   "n": 10,
+   "date": "2026-12-28",
+   "title": "Joshua Tree and Pioneertown",
+   "endPlaceId": "h_rowan",
+   "accommodationId": "rowan",
+   "departTime": "07:30",
+   "stops": [
+    {
+     "id": "s10a",
+     "activityId": "a_jt_drive"
+    },
+    {
+     "id": "s10b",
+     "activityId": "a_jt_keys"
+    },
+    {
+     "id": "s10c",
+     "activityId": "a_jt_mara"
+    },
+    {
+     "id": "s10d",
+     "activityId": "a_pioneertown"
+    },
+    {
+     "id": "s10e",
+     "activityId": "a_pappy",
+     "priority": "optional"
+    }
+   ],
+   "notes": "Most Joshua Tree trails exclude dogs; this plan sticks to roads, overlooks and the pet-permitted Oasis of Mara walk."
+  },
+  "d11": {
+   "id": "d11",
+   "n": 11,
+   "date": "2026-12-29",
+   "title": "North to Lone Pine & Alabama Hills",
+   "endPlaceId": "lone_pine",
+   "altOvernightIds": [
+    "beatty"
+   ],
+   "accommodationId": null,
+   "candidateHotelIds": [
+    "dowvilla"
+   ],
+   "provisional": true,
+   "departTime": "08:00",
+   "stops": [
+    {
+     "id": "s11a",
+     "activityId": "a_mobius"
+    }
+   ],
+   "notes": "Alabama Hills is provisional. Alternative: skip Lone Pine and go Palm Springs → Death Valley via Baker/Shoshone."
+  },
+  "d12": {
+   "id": "d12",
+   "n": 12,
+   "date": "2026-12-30",
+   "title": "Death Valley crossing",
+   "endPlaceId": "beatty",
+   "altOvernightIds": [
+    "death_valley"
+   ],
+   "accommodationId": null,
+   "candidateHotelIds": [
+    "stagecoach"
+   ],
+   "departTime": "07:30",
+   "stops": [
+    {
+     "id": "s12a",
+     "activityId": "a_dv_crowley",
+     "priority": "optional"
+    },
+    {
+     "id": "s12b",
+     "activityId": "a_dv_dunes"
+    },
+    {
+     "id": "s12c",
+     "activityId": "a_dv_fc"
+    },
+    {
+     "id": "s12d",
+     "activityId": "a_dv_badwater"
+    },
+    {
+     "id": "s12e",
+     "activityId": "a_dv_zabriskie"
+    },
+    {
+     "id": "s12f",
+     "activityId": "a_rhyolite",
+     "priority": "optional"
+    }
+   ],
+   "notes": "No Supercharger inside the park has been confirmed. Arrive with a healthy charge from Lone Pine; Beatty has 8 Superchargers."
+  },
+  "d13": {
+   "id": "d13",
+   "n": 13,
+   "date": "2026-12-31",
+   "title": "Mojave National Preserve to Las Vegas",
+   "holiday": "New Year's Eve",
+   "endPlaceId": "henderson",
+   "altOvernightIds": [
+    "summerlin"
+   ],
+   "accommodationId": null,
+   "candidateHotelIds": [],
+   "departTime": "07:00",
+   "stops": [
+    {
+     "id": "s13a",
+     "activityId": "a_kelso_depot"
+    },
+    {
+     "id": "s13b",
+     "activityId": "a_kelso_dunes"
+    },
+    {
+     "id": "s13c",
+     "activityId": "a_hole_wall",
+     "priority": "optional"
+    }
+   ],
+   "notes": "Strip fireworks at midnight — stay well away from the Strip for the dogs. Kelbaker Road alignment is approximate in this app."
+  },
+  "d14": {
+   "id": "d14",
+   "n": 14,
+   "date": "2027-01-01",
+   "title": "New Year's Day at Red Rock, then east",
+   "holiday": "New Year's Day",
+   "endPlaceId": "flagstaff",
+   "altOvernightIds": [
+    "kingman"
+   ],
+   "accommodationId": null,
+   "candidateHotelIds": [],
+   "departTime": "08:00",
+   "stops": [
+    {
+     "id": "s14a",
+     "activityId": "a_rr_drive"
+    },
+    {
+     "id": "s14b",
+     "activityId": "a_rr_calico"
+    },
+    {
+     "id": "s14c",
+     "activityId": "a_rr_moenkopi",
+     "priority": "backup"
+    }
+   ],
+   "notes": "Red Rock Scenic Drive needs a timed-entry reservation. Flagstaff at ~7,000 ft often has snow in January; Kingman is the low-elevation fallback."
+  },
+  "d15": {
+   "id": "d15",
+   "n": 15,
+   "date": "2027-01-02",
+   "title": "Long haul on I-40",
+   "endPlaceId": "amarillo",
+   "altOvernightIds": [
+    "albuquerque",
+    "tucumcari"
+   ],
+   "accommodationId": null,
+   "candidateHotelIds": [
+    "hiex_amarillo"
+   ],
+   "departTime": "06:30",
+   "stops": [],
+   "notes": "Lose an hour entering Central Time in Texas. Over 600 road miles — consider splitting at Albuquerque if Day 14 ends early."
+  },
+  "d16": {
+   "id": "d16",
+   "n": 16,
+   "date": "2027-01-03",
+   "title": "Home to Dallas",
+   "endPlaceId": "dallas",
+   "accommodationId": null,
+   "departTime": "08:00",
+   "stops": [
+    {
+     "id": "s16a",
+     "activityId": "a_cadillac",
+     "priority": "optional"
+    }
+   ],
+   "notes": ""
+  }
+ },
+ "reservations": {
+  "r_atb": {
+   "id": "r_atb",
+   "type": "pass",
+   "title": "America the Beautiful annual pass",
+   "status": "todo",
+   "deadline": null,
+   "dayIds": [
+    "d2",
+    "d3",
+    "d10",
+    "d12"
+   ],
+   "note": "Covers entrance fees at White Sands, Joshua Tree, Death Valley and BLM standard amenity fees. Price reported $80 — verify.",
+   "url": "https://www.nps.gov/planyourvisit/passes.htm"
+  },
+  "r_redrock": {
+   "id": "r_redrock",
+   "type": "timed-entry",
+   "title": "Red Rock Canyon Scenic Drive timed entry — Jan 1",
+   "status": "todo",
+   "deadline": null,
+   "dayIds": [
+    "d14"
+   ],
+   "note": "Release windows vary; check recreation.gov.",
+   "url": "https://www.recreation.gov/"
+  },
+  "r_isd": {
+   "id": "r_isd",
+   "type": "permit",
+   "title": "Imperial Sand Dunes recreation permit (if required for day use)",
+   "status": "research",
+   "deadline": null,
+   "dayIds": [
+    "d4"
+   ],
+   "note": "Confirm with BLM El Centro Field Office.",
+   "url": "https://www.blm.gov/visit/imperial-sand-dunes"
+  },
+  "r_whsa": {
+   "id": "r_whsa",
+   "type": "alert",
+   "title": "White Sands missile-test closure check",
+   "status": "todo",
+   "deadline": "2026-12-18",
+   "dayIds": [
+    "d2"
+   ],
+   "note": "NPS posts scheduled Dunes Drive / US-70 closures.",
+   "url": "https://www.nps.gov/whsa/planyourvisit/park-closures.htm"
+  },
+  "r_xmaseve": {
+   "id": "r_xmaseve",
+   "type": "dining",
+   "title": "Christmas Eve dinner reservation (Coronado)",
+   "status": "todo",
+   "deadline": null,
+   "dayIds": [
+    "d6"
+   ],
+   "note": "Decide patio-with-dogs vs. dogs at hotel."
+  },
+  "r_xmasday": {
+   "id": "r_xmasday",
+   "type": "dining",
+   "title": "Christmas Day meal plan",
+   "status": "todo",
+   "deadline": null,
+   "dayIds": [
+    "d7"
+   ],
+   "note": "Confirm Dec 25 hours."
+  },
+  "r_oceanvilla_call": {
+   "id": "r_oceanvilla_call",
+   "type": "hotel",
+   "title": "Call Ocean Villa Inn: 3 dogs, fees, unattended policy, EV",
+   "status": "todo",
+   "deadline": null,
+   "dayIds": [
+    "d4",
+    "d5",
+    "d6",
+    "d7",
+    "d8"
+   ],
+   "note": "Listings now say max 2 pets."
+  },
+  "r_rowan_call": {
+   "id": "r_rowan_call",
+   "type": "hotel",
+   "title": "Confirm Kimpton Rowan: 3 dogs, resort fee, overnight charging with valet",
+   "status": "todo",
+   "deadline": null,
+   "dayIds": [
+    "d9",
+    "d10"
+   ]
+  }
+ },
+ "checklist": {
+  "k1": {
+   "id": "k1",
+   "text": "Dog vaccination records + rabies certificates (digital and paper)",
+   "done": false
+  },
+  "k2": {
+   "id": "k2",
+   "text": "Leashes (6 ft max for NPS), harnesses, ID tags with cell number",
+   "done": false
+  },
+  "k3": {
+   "id": "k3",
+   "text": "Dog booties for gypsum, salt flats and cholla areas",
+   "done": false
+  },
+  "k4": {
+   "id": "k4",
+   "text": "Tesla J1772 adapter (+ CCS adapter if your car supports it)",
+   "done": false
+  },
+  "k5": {
+   "id": "k5",
+   "text": "Winter kit: blankets, traction devices allowed for Tesla tires (for Idyllwild/Flagstaff chain controls)",
+   "done": false
+  },
+  "k6": {
+   "id": "k6",
+   "text": "America the Beautiful pass",
+   "done": false
+  },
+  "k7": {
+   "id": "k7",
+   "text": "Download offline maps for Chiricahua, Death Valley, Mojave (spotty cell service)",
+   "done": false
+  },
+  "k8": {
+   "id": "k8",
+   "text": "Calming plan for New Year's Eve fireworks",
+   "done": false
+  }
+ },
+ "costs": {
+  "c_atb": {
+   "id": "c_atb",
+   "category": "park",
+   "label": "America the Beautiful pass",
+   "amount": 80,
+   "status": "estimated",
+   "note": "Reported price — verify"
+  }
+ },
+ "notes": {}
+}

@@ -1,0 +1,10 @@
+{
+  "name": "christmas-road-trip-planner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shared, dog-aware, EV-aware road trip planner",
+  "scripts": { "build": "node tools/build.mjs", "start": "node server/server.mjs", "seed": "node tools/seed.mjs public/data/seed.json" },
+  "optionalDependencies": { "@anthropic-ai/sdk": "*" },
+  "engines": { "node": ">=18" }
+}

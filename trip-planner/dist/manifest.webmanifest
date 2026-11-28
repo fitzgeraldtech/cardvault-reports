@@ -1,0 +1,9 @@
+{
+ "name": "Christmas Road Trip 2026",
+ "short_name": "Road Trip",
+ "start_url": "./#today",
+ "display": "standalone",
+ "background_color": "#f7f3ea",
+ "theme_color": "#24463a",
+ "icons": []
+}
