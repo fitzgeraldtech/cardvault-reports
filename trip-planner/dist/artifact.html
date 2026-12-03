@@ -2074,6 +2074,7 @@ Rules: Use only ids that exist in the data unless you create them with "put" in 
           ${pd.along.filter(a => !TP.isFast(a.charger)).map(a => `<div class="small">${I.bolt} ${e(a.charger.name)} <span class="muted">(${e(EN.chargerKinds[a.charger.kind])}${a.charger.status === 'unconfirmed' ? ', unconfirmed' : ''})</span></div>`).join('')}</div>
         <div class="mini"><h4>Reservations & permits</h4>${res.map(r => `<div class="small"><span class="pill ${r.status === 'done' ? 'ok' : 'warn'}">${e(r.status)}</span> ${e(r.title)}</div>`).join('') || '<div class="small muted">None tracked.</div>'}</div>
       </div>
+      ${V.links('days', d.id, d.links)}
       <div class="field"><span>Notes & contingencies</span><textarea data-change="setDayNotes" data-id="${e(d.id)}" rows="3"${dis()}>${e(d.notes || '')}</textarea></div>
       ${V.comments('days/' + d.id)}
     </div>`;
@@ -2100,6 +2101,10 @@ Rules: Use only ids that exist in the data unless you create them with "put" in 
         <select class="inline" data-change="stopToDay" data-id="${e(d.id)}" data-stop="${e(x.id)}" aria-label="Move to day"${dis()}>${opt('', 'Move to…', true)}${days.filter(o => o.id !== d.id).map(o => opt(o.id, `Day ${o.n} · ${U.fmtDate(o.date)}`)).join('')}</select>
         <button class="btn sm icon ghost" data-act="stopRemove" data-id="${e(d.id)}" data-stop="${e(x.id)}" aria-label="Remove"${dis()}>${I.trash}</button>
       </div></div>`;
+  };
+  V.links = function (c, id, links = []) {
+    return `<div class="links"><h4 class="eyebrow">Saved links</h4>${links.length ? `<div class="stack" style="gap:6px;margin-top:6px">${links.map((l, i) => { const u = U.safeUrl(l.url); return `<div class="row" style="gap:6px;align-items:flex-start"><span style="flex:1;min-width:0">${u ? `<a href="${e(u)}" target="_blank" rel="noopener">${e(l.label || u)}</a>` : e(l.label)}${l.note ? `<div class="small muted">${e(l.note)}</div>` : ''}</span><button class="btn sm icon ghost" data-act="linkRemove" data-c="${e(c)}" data-id="${e(id)}" data-i="${i}" aria-label="Remove link"${dis()}>${I.trash}</button></div>`; }).join('')}</div>` : '<div class="small muted">No links saved yet.</div>'}
+      <form class="row" data-form="addLink" data-c="${e(c)}" data-id="${e(id)}" style="margin-top:8px"><input class="inline" name="url" type="url" placeholder="https://…" required aria-label="Link address" style="flex:2;min-width:0"><input class="inline" name="label" placeholder="What is it?" aria-label="Link name" style="flex:1;min-width:0"><button class="btn sm" type="submit"${dis()}>${I.plus}Save link</button></form></div>`;
   };
   V.comments = function (target) {
     const cs = TP.store.commentsFor(target);
@@ -2165,6 +2170,7 @@ Rules: Use only ids that exist in the data unless you create them with "put" in 
         <dt>Time zone</dt><dd>${e(p.tz || '—')}</dd>
       </dl>
       <div class="row">${V.navLinks([p])}<button class="btn sm" data-act="focusPlace" data-id="${e(p.id)}">${I.map}Show on map</button></div>
+      ${V.links('places', p.id, p.links)}
       ${hotel ? `<div class="card" style="padding:12px"><div class="row"><b style="flex:1">${e(hotel.name)}</b>${V.hstatus(hotel.status)}</div><div class="row" style="margin-top:6px">${V.elig(TP.eligibility(s, hotel))}${V.ev(hotel.ev?.status)}</div><button class="btn sm ghost" data-act="openHotel" data-id="${e(hotel.id)}" style="margin-top:6px">Open in Stays</button></div>` : ''}
       ${acts.map(a => V.actDetail(a)).join('')}
       <form class="card stack" data-form="addToDay" data-place="${e(id)}" style="padding:12px;gap:8px"><b>Add to the itinerary</b>
@@ -2780,6 +2786,7 @@ Rules: Use only ids that exist in the data unless you create them with "put" in 
   A.exportSummary = () => saveFile('christmas-road-trip-summary.html', summaryHtml(), 'text/html');
   A.reset = () => { ui.confirmReset = true; render(); }; A.resetCancel = () => { ui.confirmReset = false; render(); };
   A.resetConfirm = async () => { ui.confirmReset = false; const r = await store.replaceAll(TP.fromSeed(TP.seed), 'Reset to the bundled plan'); ui.toast(r.ok ? 'Reset. Undo from History if needed.' : r.errors.join(' ')); };
+  A.linkRemove = t => { const c = t.dataset.c, id = t.dataset.id, ent = store.state[c][id]; const l = (ent.links || []).filter((_, i) => i !== +t.dataset.i); commit([{ t: 'set', c, id, p: 'links', v: l }], `Remove link from ${ent.name || 'Day ' + ent.n}`, 'Link removed. Undo from History if needed.'); };
   A.costDel = t => { const c = store.state.costs[t.dataset.id]; commit([{ t: 'del', c: 'costs', id: c.id }], `Remove cost “${c.label}”`); };
   A.seedShared = async () => { ui.toast('Loading the plan into the shared trip…', 20000); try { await store.adapter.seed(TP.fromSeed(TP.seed)); store.status.empty = false; ui.toast('Shared trip ready.'); render(); } catch (err) { ui.toast('Could not load: ' + (err.message || err.code)); } };
   A.afdcFetch = async () => { try { const r = await fetch('/api/afdc', { headers: TP.LS.get('tp.key') ? { Authorization: 'Bearer ' + TP.LS.get('tp.key') } : {} }); const j = await r.json(); if (!r.ok) throw new Error(j.error); const ops = afdcToOps(j); if (!ops.length) return ui.toast('No new stations near the route.'); proposeImported(ops, `Add ${ops.length} AFDC charging stations near the route`, 'Fetched from the DOE Alternative Fuels Data Center API.', [{ label: 'DOE AFDC', url: 'https://afdc.energy.gov/stations/', kind: 'official' }]); } catch (err) { ui.toast('AFDC fetch failed: ' + err.message); } };
@@ -2862,6 +2869,7 @@ Rules: Use only ids that exist in the data unless you create them with "put" in 
     const u = U.safeUrl(fd.get('srcUrl')); if (u) v.sources.push({ label: u.replace(/^https:\/\//, '').slice(0, 60), url: u, kind: 'user', checked: new Date().toISOString().slice(0, 10) });
     commit([{ t: 'put', c: 'activities', id, v }], `Add activity ${v.name}`, 'Added to the library.');
   };
+  F.addLink = (f, fd) => { const u = U.safeUrl(String(fd.get('url') || '').trim()); if (!u) return ui.toast('Links must start with https://'); const c = f.dataset.c, id = f.dataset.id, ent = store.state[c][id]; const label = String(fd.get('label') || '').trim() || u.replace(/^https:\/\//, '').slice(0, 70); commit([{ t: 'set', c, id, p: 'links', v: [...(ent.links || []), { label, url: u, addedAt: new Date().toISOString().slice(0, 10) }] }], `Save link “${label}” to ${ent.name || 'Day ' + ent.n}`, 'Link saved.'); };
   F.comment = async (f, fd) => { const t = String(fd.get('text') || '').trim(); if (!t) return; try { await store.addComment(f.dataset.target, t); } catch (err) { ui.toast('Could not post: ' + (err.message || err.code)); } };
   F.addRes = (f, fd) => { const id = U.uid('r'); commit([{ t: 'put', c: 'reservations', id, v: { id, type: 'task', title: fd.get('title').trim(), status: 'todo', deadline: null, dayIds: fd.get('dayId') ? [fd.get('dayId')] : [] } }], 'Add reservation/task'); };
   F.addCheck = (f, fd) => { const id = U.uid('k'); commit([{ t: 'put', c: 'checklist', id, v: { id, text: fd.get('text').trim(), done: false } }], 'Add checklist item'); };

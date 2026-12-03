@@ -170,6 +170,7 @@
           ${pd.along.filter(a => !TP.isFast(a.charger)).map(a => `<div class="small">${I.bolt} ${e(a.charger.name)} <span class="muted">(${e(EN.chargerKinds[a.charger.kind])}${a.charger.status === 'unconfirmed' ? ', unconfirmed' : ''})</span></div>`).join('')}</div>
         <div class="mini"><h4>Reservations & permits</h4>${res.map(r => `<div class="small"><span class="pill ${r.status === 'done' ? 'ok' : 'warn'}">${e(r.status)}</span> ${e(r.title)}</div>`).join('') || '<div class="small muted">None tracked.</div>'}</div>
       </div>
+      ${V.links('days', d.id, d.links)}
       <div class="field"><span>Notes & contingencies</span><textarea data-change="setDayNotes" data-id="${e(d.id)}" rows="3"${dis()}>${e(d.notes || '')}</textarea></div>
       ${V.comments('days/' + d.id)}
     </div>`;
@@ -196,6 +197,10 @@
         <select class="inline" data-change="stopToDay" data-id="${e(d.id)}" data-stop="${e(x.id)}" aria-label="Move to day"${dis()}>${opt('', 'Move to…', true)}${days.filter(o => o.id !== d.id).map(o => opt(o.id, `Day ${o.n} · ${U.fmtDate(o.date)}`)).join('')}</select>
         <button class="btn sm icon ghost" data-act="stopRemove" data-id="${e(d.id)}" data-stop="${e(x.id)}" aria-label="Remove"${dis()}>${I.trash}</button>
       </div></div>`;
+  };
+  V.links = function (c, id, links = []) {
+    return `<div class="links"><h4 class="eyebrow">Saved links</h4>${links.length ? `<div class="stack" style="gap:6px;margin-top:6px">${links.map((l, i) => { const u = U.safeUrl(l.url); return `<div class="row" style="gap:6px;align-items:flex-start"><span style="flex:1;min-width:0">${u ? `<a href="${e(u)}" target="_blank" rel="noopener">${e(l.label || u)}</a>` : e(l.label)}${l.note ? `<div class="small muted">${e(l.note)}</div>` : ''}</span><button class="btn sm icon ghost" data-act="linkRemove" data-c="${e(c)}" data-id="${e(id)}" data-i="${i}" aria-label="Remove link"${dis()}>${I.trash}</button></div>`; }).join('')}</div>` : '<div class="small muted">No links saved yet.</div>'}
+      <form class="row" data-form="addLink" data-c="${e(c)}" data-id="${e(id)}" style="margin-top:8px"><input class="inline" name="url" type="url" placeholder="https://…" required aria-label="Link address" style="flex:2;min-width:0"><input class="inline" name="label" placeholder="What is it?" aria-label="Link name" style="flex:1;min-width:0"><button class="btn sm" type="submit"${dis()}>${I.plus}Save link</button></form></div>`;
   };
   V.comments = function (target) {
     const cs = TP.store.commentsFor(target);
@@ -261,6 +266,7 @@
         <dt>Time zone</dt><dd>${e(p.tz || '—')}</dd>
       </dl>
       <div class="row">${V.navLinks([p])}<button class="btn sm" data-act="focusPlace" data-id="${e(p.id)}">${I.map}Show on map</button></div>
+      ${V.links('places', p.id, p.links)}
       ${hotel ? `<div class="card" style="padding:12px"><div class="row"><b style="flex:1">${e(hotel.name)}</b>${V.hstatus(hotel.status)}</div><div class="row" style="margin-top:6px">${V.elig(TP.eligibility(s, hotel))}${V.ev(hotel.ev?.status)}</div><button class="btn sm ghost" data-act="openHotel" data-id="${e(hotel.id)}" style="margin-top:6px">Open in Stays</button></div>` : ''}
       ${acts.map(a => V.actDetail(a)).join('')}
       <form class="card stack" data-form="addToDay" data-place="${e(id)}" style="padding:12px;gap:8px"><b>Add to the itinerary</b>

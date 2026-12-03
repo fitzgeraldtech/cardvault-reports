@@ -63,7 +63,7 @@ place('fort_bowie', 'Fort Bowie National Historic Site', 'park', 32.1467, -109.4
 place('imperial_dunes', 'Imperial Sand Dunes — Osborne Overlook', 'park', 32.9950, -115.1350, 'CA', { coord: 'approx', priority: 'high', address: 'CA-78 east of Brawley (Glamis area)', website: 'https://www.blm.gov/visit/imperial-sand-dunes', agency: 'BLM' });
 place('imperial_dunes_i8', 'Imperial Sand Dunes — Buttercup / I-8 viewing area', 'park', 32.7240, -114.8650, 'CA', { coord: 'approx', optional: true, desc: 'Dunes right beside I-8 west of Yuma; the lowest-detour way to see the dunes.', website: 'https://www.blm.gov/visit/imperial-sand-dunes', agency: 'BLM' });
 place('joshua_tree', 'Joshua Tree National Park — West Entrance', 'park', 34.0787, -116.3880, 'CA', { coord: 'approx', priority: 'high', website: 'https://www.nps.gov/jotr/', agency: 'NPS' });
-place('death_valley', 'Death Valley — Furnace Creek Visitor Center', 'park', 36.4617, -116.8656, 'CA', { priority: 'high', website: 'https://www.nps.gov/deva/', agency: 'NPS' });
+place('death_valley', 'Death Valley — Furnace Creek Visitor Center', 'park', 36.4617, -116.8656, 'CA', { priority: 'high', website: 'https://www.nps.gov/deva/', agency: 'NPS', links: [{ label: 'NPS Death Valley — Pets: where dogs can go and what to do with them', url: 'https://www.nps.gov/deva/planyourvisit/pets.htm', addedAt: '2026-12-03' }] });
 place('mojave', 'Mojave National Preserve — Kelso Depot', 'park', 35.0125, -115.6536, 'CA', { priority: 'high', website: 'https://www.nps.gov/moja/', agency: 'NPS' });
 place('red_rock', 'Red Rock Canyon NCA — Visitor Center', 'park', 36.1355, -115.4275, 'NV', { priority: 'high', website: 'https://www.blm.gov/programs/national-conservation-lands/nevada/red-rock-canyon', agency: 'BLM' });
 place('alabama_hills', 'Alabama Hills National Scenic Area', 'park', 36.6106, -118.1251, 'CA', { coord: 'approx', optional: true, provisional: true, website: 'https://www.blm.gov/visit/alabama-hills', agency: 'BLM' });
@@ -348,6 +348,7 @@ day(11, '2026-12-29', { title: 'North to Lone Pine & Alabama Hills', endPlaceId:
   departTime: '08:00', stops: [stop('s11a', 'a_mobius')], notes: 'Alabama Hills is provisional. Alternative: skip Lone Pine and go Palm Springs → Death Valley via Baker/Shoshone.' });
 day(12, '2026-12-30', { title: 'Death Valley crossing', endPlaceId: 'beatty', altOvernightIds: ['death_valley'], accommodationId: null, candidateHotelIds: ['stagecoach'],
   departTime: '07:30', stops: [stop('s12a', 'a_dv_crowley', 'optional'), stop('s12b', 'a_dv_dunes'), stop('s12c', 'a_dv_fc'), stop('s12d', 'a_dv_badwater'), stop('s12e', 'a_dv_zabriskie'), stop('s12f', 'a_rhyolite', 'optional')],
+  links: [{ label: 'NPS Death Valley — Pets: where dogs can go and what to do with them', url: 'https://www.nps.gov/deva/planyourvisit/pets.htm', addedAt: '2026-12-03' }],
   notes: 'No Supercharger inside the park has been confirmed. Arrive with a healthy charge from Lone Pine; Beatty has 8 Superchargers.' });
 day(13, '2026-12-31', { title: 'Mojave National Preserve to Las Vegas', holiday: "New Year's Eve", endPlaceId: 'henderson', altOvernightIds: ['summerlin'], accommodationId: null, candidateHotelIds: [],
   departTime: '07:00', stops: [stop('s13a', 'a_kelso_depot'), stop('s13b', 'a_kelso_dunes'), stop('s13c', 'a_hole_wall', 'optional')],

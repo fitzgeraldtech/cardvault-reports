@@ -594,7 +594,14 @@
    "tz": "America/Los_Angeles",
    "priority": "high",
    "website": "https://www.nps.gov/deva/",
-   "agency": "NPS"
+   "agency": "NPS",
+   "links": [
+    {
+     "label": "NPS Death Valley — Pets: where dogs can go and what to do with them",
+     "url": "https://www.nps.gov/deva/planyourvisit/pets.htm",
+     "addedAt": "2026-12-03"
+    }
+   ]
   },
   "mojave": {
    "id": "mojave",
@@ -4104,6 +4111,13 @@
      "id": "s12f",
      "activityId": "a_rhyolite",
      "priority": "optional"
+    }
+   ],
+   "links": [
+    {
+     "label": "NPS Death Valley — Pets: where dogs can go and what to do with them",
+     "url": "https://www.nps.gov/deva/planyourvisit/pets.htm",
+     "addedAt": "2026-12-03"
     }
    ],
    "notes": "No Supercharger inside the park has been confirmed. Arrive with a healthy charge from Lone Pine; Beatty has 8 Superchargers."
